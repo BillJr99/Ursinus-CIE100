@@ -620,10 +620,6 @@ schedule:
         dlink: "Participation/Forster"
         points: 10
         submission_types: "written"
-      - dtitle: "Participation: Evidence Workshop (Paper 3) Due"
-        dlink: "Participation/EvidenceWorkshop"
-        points: 10
-        submission_types: "written"
     readings:
       - rtitle: "Continue discussing McLuhan"
         rlink: false
@@ -633,8 +629,8 @@ schedule:
     date: "1"
     title: "Forster, The Machine Stops: Prophecy from 1909"
     deliverables:
-      - dtitle: "Informal Writing: The Machine Stops Writing Prompt Due"
-        dlink: "Participation/Forster"
+      - dtitle: "Participation: Evidence Workshop (Paper 3) Due"
+        dlink: "Participation/EvidenceWorkshop"
         points: 10
         submission_types: "written"
       - dtitle: "Essay 3: Final Draft Handed Out"
@@ -656,6 +652,10 @@ schedule:
     date: "0"
     title: "Forster, Continued, and Final Revision Workshop (Tuesday 12/8 Follows a Thursday Schedule)"
     deliverables:
+      - dtitle: "Informal Writing: The Machine Stops Writing Prompt Due"
+        dlink: "Participation/Forster"
+        points: 10
+        submission_types: "written"
       - dtitle: "Essay 3: Final Draft Due"
         dlink: "Assignments/Essay3"
         points: 60
@@ -794,7 +794,7 @@ The scaffolded deliverables and drafts for each essay fall on the dates below (a
 
 #### In-Class Participation (30%) {#participation}
 
-This is a discussion seminar, so your voice is course material as much as the texts are, and we build the section's thinking together one meeting at a time.  This component has two halves, answering two different questions: *were you here and contributing?* and *how well?*  I wrote the [Preparing for Discussion](Participation/PreparingForDiscussion) guide so that nobody has to improvise their way into the conversation.  Please read it before the first discussion, and come back to it whenever a text resists you.
+This is a discussion seminar, so your voice is course material as much as the texts are, and we build the section's thinking together one meeting at a time.  This component has two halves, answering two different questions: *were you here and contributing?* and *how well?*  I wrote the Preparing for Discussion guide so that nobody has to improvise their way into the conversation.  Please read it before the first discussion, and come back to it whenever a text resists you.
 
 **Daily meaningful participation: about half of the 30 points.**  You earn **half a point toward your final grade for each class meeting in which you contribute meaningfully**, which comes to roughly fourteen to fifteen points across the semester's discussions.  I define "meaningful" broadly on purpose, because a good discussion needs more than one kind of voice and because you all arrive ready to contribute in different ways.  That is the principle of Universal Design the whole course is built on.  Any of these earns the day's credit:
 
@@ -806,7 +806,7 @@ This is a discussion seminar, so your voice is course material as much as the te
 
 A quiet day is not a penalty.  It is a half-point you did not earn, and I would like you to finish the semester having left very few of them on the table.
 
-**Quality of engagement: the other half.**  The remaining points reflect the *depth* of your contributions across the term, and I assess them holistically against the rubric below at midterm and again at the end.  I will tell you where you stand at midterm, and you will complete a short self-assessment at both points (see the [Preparing for Discussion](Participation/PreparingForDiscussion) guide), so your own sense of your growth is part of the grade and nothing at the end comes as a surprise.
+**Quality of engagement: the other half.**  The remaining points reflect the *depth* of your contributions across the term, and I assess them holistically against the rubric below at midterm and again at the end.  I will tell you where you stand at midterm, and you will complete a short self-assessment at both points (see the Preparing for Discussion guide), so your own sense of your growth is part of the grade and nothing at the end comes as a surprise.
 
 | Dimension | Pre-Emerging | Beginning | Progressing | Proficient |
 | --- | --- | --- | --- | --- |
