@@ -191,11 +191,6 @@ schedule:
         dlink: "Participation/Allegory"
         points: 10
         submission_types: "written"
-      - dtitle: "Participation: Class Participation and Discussion Handed Out"
-        dlink: "Participation/PreparingForDiscussion"
-        points: 10
-        submission_types: "written"
-        module: overarching
     readings:
       - rtitle: "Plato, Allegory of the Cave (CIE Reader)"
         rlink: false
@@ -661,10 +656,6 @@ schedule:
     date: "0"
     title: "Forster, Continued, and Final Revision Workshop (Tuesday 12/8 Follows a Thursday Schedule)"
     deliverables:
-      - dtitle: "Participation: Class Participation and Discussion Due"
-        dlink: "Participation/PreparingForDiscussion"
-        points: 10
-        submission_types: "written"
       - dtitle: "Essay 3: Final Draft Due"
         dlink: "Assignments/Essay3"
         points: 60
