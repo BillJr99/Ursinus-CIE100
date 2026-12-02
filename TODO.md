@@ -28,3 +28,4 @@
 - [ ] Use ungrading. (added 2026-11-29)
 - [ ] Have teams establish themselves up front, and write a script that forms those groups. (added 2026-11-29)
 - [ ] Refine the writing prompts, course schedule, and essay prompts together. Make each prompt clear about what students should read, write, and submit; sequence the writing workshops and drafts so each step prepares students for the next. (added 2026-12-02)
+- [ ] Align writing prompts with planned class discussions. Ask students to bring a claim, a passage that supports it, and a question or counterargument they want the class to debate. (added 2026-12-02)

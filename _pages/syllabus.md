@@ -175,13 +175,9 @@ schedule:
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "All-CIE Opening Meeting on Friday, August 21, 10:15-11:30 AM in Pfahler 208, our regular classroom (community building and course introduction, held before the semester's regular class meetings begin); the Ice Breaker Reflection and the Allegory of the Cave writing prompt are handed out there (the Allegory prompt is also distributed with the pre-semester reading assignment)"
-        rlink: false
-      - rtitle: "CIE Common Event on Friday, August 21, 11:45 AM-12:30 PM, immediately following our 10:15-11:30 AM meeting (all-CIE opening event, held before classes begin on Monday, August 24, and before our regular Tuesday/Thursday meetings start on August 25): the Read-a-thon, \"Reading as Resistance\" - we discuss the practice of reading in Pfahler 208, then walk over to our assigned space on the Library 3rd floor and read together for 30 minutes"
-        rlink: false
-      - rtitle: "Matt Renwick, \"Reading as an Act of Resistance\" - the post behind the Read-a-thon, on three reasons the practice of reading matters: it builds your capacity to pay attention to one thing, it improves your knowledge, language, and perspective, and it brings people together around a common cause"
+      - rtitle: "Matt Renwick, “Reading as an Act of Resistance”"
         rlink: "https://readbyexample.substack.com/p/reading-as-an-act-of-resistance"
-      - rtitle: "Pre-semester reading: Plato, Allegory of the Cave (CIE Reader)"
+      - rtitle: "Plato, Allegory of the Cave (CIE Reader)"
         rlink: false
   - week: "0"
     date: "0"
@@ -193,8 +189,6 @@ schedule:
         submission_types: "written"
     readings:
       - rtitle: "Plato, Allegory of the Cave (CIE Reader)"
-        rlink: false
-      - rtitle: "Close reading workshop: reading in passes, marking anchor passages, and annotating for discussion, using the Allegory of the Cave"
         rlink: false
       - rtitle: "Center for Writing and Speaking: Reading to Write"
         rlink: "https://www.ursinus.edu/live/files/4030-reading-to-write-ppt-001"
@@ -217,7 +211,7 @@ schedule:
     readings:
       - rtitle: "Adichie, Dear Ijeawele, pp. 1-36 (first seven suggestions)"
         rlink: false
-      - rtitle: "Reading response genres: the Four A's (an alternative format you may use for any writing prompt this semester)"
+      - rtitle: "The Four A’s"
         rlink: "Participation/FourAs"
   - week: "1"
     date: "0"
@@ -234,7 +228,7 @@ schedule:
     readings:
       - rtitle: "Adichie, Dear Ijeawele, pp. 36-end (suggestions 8-15)"
         rlink: false
-      - rtitle: "Rotating Discussion Roles: the four seminar roles and how to prepare for each"
+      - rtitle: "Rotating Discussion Roles"
         rlink: "Participation/DiscussionRoles"
   - week: "1"
     date: "1"
@@ -272,11 +266,11 @@ schedule:
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Katie Merz, Live the Questions (Smokestack); class visits the installation"
+      - rtitle: "Katie Merz, Live the Questions (Smokestack)"
         rlink: "https://www.ursinus.edu/live/profiles/5345-katie-merz-live-the-questions/_ingredients/templates/berman-2018/exhibition"
-      - rtitle: "Visual Response Worksheet: the four-question looking protocol we use at the installation, in order, describing before interpreting"
+      - rtitle: "Visual Response Worksheet"
         rlink: false
-      - rtitle: "Before Sappho: How to Read Hard Texts in CIE - the three-pass strategy and what to do when a reading defeats you"
+      - rtitle: "How to Read Hard Texts in CIE"
         rlink: "Participation/ReadingHardTexts"
   - week: "2"
     date: "1"
@@ -310,9 +304,9 @@ schedule:
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Continue discussing Sappho"
+      - rtitle: "Sappho (Barnard translation)"
         rlink: false
-      - rtitle: "Islamic Mystic Poetry Worksheet, handed out with the writing prompt; have it ready at both Islamic Mystic Poetry meetings"
+      - rtitle: "Islamic Mystic Poetry Worksheet"
         rlink: false
   - week: "3"
     date: "1"
@@ -330,7 +324,7 @@ schedule:
     readings:
       - rtitle: "Islamic Mystic Poetry (CIE Reader)"
         rlink: false
-      - rtitle: "Islamic Mystic Poetry Worksheet: the Ecstasy and Service evidence log we build together, quoting and naming each poem before tagging it"
+      - rtitle: "Islamic Mystic Poetry Worksheet"
         rlink: false
   - week: "4"
     date: "0"
@@ -346,9 +340,7 @@ schedule:
         rubricpath: "_pages/Assignments/asmt-essay1.md"
         submission_types: "written"
     readings:
-      - rtitle: "Continue discussing Islamic Mystic Poetry"
-        rlink: false
-      - rtitle: "CIE Common Event this week: Sport and Humanity Hub, Wednesday, September 23, 1:30-2:30 PM (during Wednesday common hours)"
+      - rtitle: "Islamic Mystic Poetry (CIE Reader)"
         rlink: false
   - week: "4"
     date: "1"
@@ -370,8 +362,6 @@ schedule:
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Have your Essay 1 draft and your Writing Fellow conference notes ready"
-        rlink: false
       - rtitle: "Center for Writing and Speaking: Resources for Students"
         rlink: "https://www.ursinus.edu/offices/center-for-writing-and-speaking/resources-for-students-/"
   - week: "5"
@@ -387,7 +377,7 @@ schedule:
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Continue discussing Euthyphro"
+      - rtitle: "Plato, Euthyphro (CIE Reader)"
         rlink: false
   - week: "6"
     date: "0"
@@ -405,9 +395,7 @@ schedule:
     readings:
       - rtitle: "Coates, Between the World and Me, pp. 1-71 (Part I)"
         rlink: false
-      - rtitle: "Preview of the Essay 2 Assignment Sheet and Sample Student Essays; in-class brainstorming workshop.  The assignment sheet is formally handed out Thursday, October 15, after Fall Break"
-        rlink: false
-      - rtitle: "Note: no class meeting Thursday 10/8 (APEX Day) or Tuesday 10/13 (Fall Break); class resumes Thursday 10/15"
+      - rtitle: "Essay 2 Assignment Sheet and Sample Student Essays"
         rlink: false
   - week: "7"
     date: "1"
@@ -428,9 +416,7 @@ schedule:
         rubricpath: "_pages/Assignments/asmt-essay2.md"
         submission_types: "written"
     readings:
-      - rtitle: "Continue discussing Between the World and Me, Part I"
-        rlink: false
-      - rtitle: "CIE Common Event: Banned Books Panel, Wednesday, October 14, 1:30-2:30 PM, Bomberger Auditorium (intellectual freedom and the fight against censorship, marking Banned Books Week)"
+      - rtitle: "Coates, Between the World and Me, pp. 1-71 (Part I)"
         rlink: false
   - week: "8"
     date: "0"
@@ -506,8 +492,6 @@ schedule:
     readings:
       - rtitle: "Genesis, chapters 12-22 (Alter translation)"
         rlink: false
-      - rtitle: "Revision workshop for Essay 2; have your draft and Writing Fellow feedback ready"
-        rlink: false
   - week: "11"
     date: "0"
     title: "Darwin: Descent with Modification and Evolution Beyond Biology"
@@ -542,7 +526,7 @@ schedule:
     readings:
       - rtitle: "McPhee selections (CIE Reader)"
         rlink: false
-      - rtitle: "We close by opening Deloria: the \"Whose sun?\" return to Plato's Cave, a short framing of Deloria as an author, and the ground rule that we say \"Deloria argues\" rather than \"Native Americans believe.\" Read the Deloria selections (CIE Reader) before Tuesday, November 17."
+      - rtitle: "Deloria selections (CIE Reader)"
         rlink: false
   - week: "12"
     date: "0"
@@ -558,11 +542,9 @@ schedule:
         submission_types: "written"
         rubricpath: "_pages/Assignments/asmt-essay3.md"
     readings:
-      - rtitle: "Deloria selections (CIE Reader).  Our full Deloria discussion, building the time-versus-space argument from quotation, then the Essay 3 assignment sheet and the in-class brainstorming workshop.  Come having marked your Deloria passages in advance, since we build the quotation board from passages you have already chosen."
+      - rtitle: "Deloria selections (CIE Reader)"
         rlink: false
-      - rtitle: "Read ahead for the Essay 3 first draft: McLuhan selections (CIE Reader) and Forster, The Machine Stops (CIE Reader).  We discuss McLuhan on 11/24 and 12/1 and Forster on 12/3 and 12/8, but every text named in the Essay 3 prompt must be read before your first draft is due on 12/3."
-        rlink: false
-      - rtitle: "Note: the last day to withdraw with a W grade is Tuesday, November 17, 2026"
+      - rtitle: "McLuhan selections (CIE Reader) and Forster, The Machine Stops (CIE Reader)"
         rlink: false
   - week: "12"
     date: "1"
@@ -586,9 +568,7 @@ schedule:
         dlink: "Participation/ThesisWorkshop"
         points: 10
         submission_types: "written"
-    readings:
-      - rtitle: "The entire class period is given over to the CIE Common Event: a student docent-led tour of the exhibition on view at the Berman Museum of Art (Center for Humanities in Action).  There is no regular class today: the Common Event replaces our class meeting, with no assigned discussion.  We meet at the museum rather than in Pfahler 208."
-        rlink: "https://www.ursinus.edu/berman/exhibitions/"
+    readings: []
   - week: "13"
     date: "0"
     title: "McLuhan: The Medium Is the Message"
@@ -608,10 +588,6 @@ schedule:
     readings:
       - rtitle: "McLuhan selections (CIE Reader)"
         rlink: false
-      - rtitle: "We close Deloria first: a silent marginalia exchange on a dense passage, then the unit debrief on where description turns into accusation."
-        rlink: false
-      - rtitle: "Thanksgiving Break Wednesday 11/25 through Friday 11/27: no class meeting"
-        rlink: false
   - week: "14"
     date: "0"
     title: "McLuhan, Continued: Media as Environments"
@@ -621,9 +597,9 @@ schedule:
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Continue discussing McLuhan"
+      - rtitle: "McLuhan selections (CIE Reader)"
         rlink: false
-      - rtitle: "Bring your week-one Allegory of the Cave writing prompt response (open from Canvas, or printed).  We revise one sentence of it in class."
+      - rtitle: "Your Allegory of the Cave response"
         rlink: false
   - week: "14"
     date: "1"
@@ -646,8 +622,6 @@ schedule:
     readings:
       - rtitle: "Forster, The Machine Stops (CIE Reader)"
         rlink: false
-      - rtitle: "Bring your Personal Machine Map from the writing prompt and your 12/1 Return to the Cave sentence."
-        rlink: false
   - week: "15"
     date: "0"
     title: "Forster, Continued, and Final Revision Workshop (Tuesday 12/8 Follows a Thursday Schedule)"
@@ -662,11 +636,7 @@ schedule:
         rubricpath: "_pages/Assignments/asmt-essay3.md"
         submission_types: "written"
     readings:
-      - rtitle: "Continue discussing The Machine Stops, followed by a revision workshop for Essay 3"
-        rlink: false
-      - rtitle: "Final revision workshop for Essay 3; the final draft is due today, our last class meeting"
-        rlink: false
-      - rtitle: "Bring your Essay 3 first draft (printed or open), any feedback on it, and your Return to the Cave sentence with its 12/3 margin note."
+      - rtitle: "Forster, The Machine Stops (CIE Reader)"
         rlink: false
 
 university:
