@@ -172,7 +172,7 @@ schedule:
   - cdate: "2026/08/21"
     title: "Convocation and Common Event"
     deliverables:
-      - dtitle: "Informal Writing: Ice Breaker Reflection Handed Out"
+      - dtitle: "Informal Writing: Ice Breaker Handed Out"
         dlink: "Participation/IceBreaker"
         points: 10
         submission_types: "written"
@@ -186,9 +186,9 @@ schedule:
         rlink: false
   - week: "0"
     date: "0"
-    title: "Plato, Allegory of the Cave: Close Reading Workshop (Shadows, Screens, and the Ascent)"
+    title: "Plato, Allegory of the Cave: Close Reading"
     deliverables:
-      - dtitle: "Informal Writing: Allegory of the Cave Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Allegory Prompt Handed Out"
         dlink: "Participation/Allegory"
         points: 10
         submission_types: "written"
@@ -199,59 +199,59 @@ schedule:
         rlink: "https://www.ursinus.edu/live/files/4030-reading-to-write-ppt-001"
   - week: "0"
     date: "1"
-    title: "Adichie, Dear Ijeawele: The First Seven Suggestions"
+    title: "Adichie, Dear Ijeawele: Suggestions 1-7"
     deliverables:
-      - dtitle: "Informal Writing: Dear Ijeawele Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Dear Ijeawele Prompt Handed Out"
         dlink: "Participation/Adichie"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: Ice Breaker Reflection Due"
+      - dtitle: "Informal Writing: Ice Breaker Due"
         dlink: "Participation/IceBreaker"
         points: 10
         submission_types: "written"
       - dtitle: "Informal Writing: Warmup Due"
         dlink: "Participation/Warmup"
         points: 10
-      - dtitle: "Informal Writing: Allegory of the Cave Writing Prompt Due"
+      - dtitle: "Informal Writing: Allegory Prompt Due"
         dlink: "Participation/Allegory"
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Adichie, Dear Ijeawele, pp. 1-36 (first seven suggestions)"
+      - rtitle: "Adichie, Dear Ijeawele, pp. 1-36"
         rlink: false
       - rtitle: "The Four A’s"
         rlink: "Participation/FourAs"
   - week: "1"
     date: "0"
-    title: "Adichie, Dear Ijeawele: Suggestions Eight Through Fifteen"
+    title: "Adichie, Dear Ijeawele: Suggestions 8-15"
     deliverables:
-      - dtitle: "Informal Writing: Dear Ijeawele Writing Prompt Due"
+      - dtitle: "Informal Writing: Dear Ijeawele Prompt Due"
         dlink: "Participation/Adichie"
         points: 10
         submission_types: "written"
-      - dtitle: "Participation: Thesis Workshop (Paper 1) Handed Out"
+      - dtitle: "Participation: Thesis Workshop Handed Out"
         dlink: "Participation/ThesisWorkshop"
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Adichie, Dear Ijeawele, pp. 36-end (suggestions 8-15)"
+      - rtitle: "Adichie, Dear Ijeawele, pp. 36-end"
         rlink: false
       - rtitle: "Rotating Discussion Roles"
         rlink: "Participation/DiscussionRoles"
   - week: "1"
     date: "1"
-    title: "Essay 1 Workshop: Brainstorming, Sample Essays, and Thesis Construction"
+    title: "Essay 1 Workshop: Finding a Thesis"
     deliverables:
       - dtitle: "Essay 1 Handed Out"
         dlink: "Assignments/Essay1"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/asmt-essay1.md"
-      - dtitle: "Participation: Thesis Workshop (Paper 1) Due"
+      - dtitle: "Participation: Thesis Workshop Due"
         dlink: "Participation/ThesisWorkshop"
         points: 10
         submission_types: "written"
-      - dtitle: "Essay 1: Thesis Statement, Quote List, and Rough Outline Handed Out"
+      - dtitle: "Essay 1: Thesis, Quotes, and Outline Handed Out"
         dlink: "Assignments/Essay1"
         points: 10
         submission_types: "written"
@@ -261,7 +261,7 @@ schedule:
         rubricpath: "_pages/Assignments/asmt-essay1.md"
         submission_types: "written"
     readings:
-      - rtitle: "Essay 1 Assignment Sheet and Sample Student Essays"
+      - rtitle: "Essay 1 Assignment Sheet and Sample Essays"
         rlink: false
       - rtitle: "Center for Writing and Speaking: Choosing and Formatting Quotations"
         rlink: "https://www.ursinus.edu/live/files/4032-choosing-and-formatting-quotations-ppt-001"
@@ -292,7 +292,7 @@ schedule:
         dlink: "Participation/EvidenceWorkshop"
         points: 10
         submission_types: "written"
-      - dtitle: "Essay 1: Thesis Statement, Quote List, and Rough Outline Due"
+      - dtitle: "Essay 1: Thesis, Quotes, and Outline Due"
         dlink: "Assignments/Essay1"
         points: 10
         submission_types: "written"
