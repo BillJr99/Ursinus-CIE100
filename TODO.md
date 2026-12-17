@@ -17,10 +17,6 @@
 
 - [ ] Add an ungraded interview with each student (a short one-on-one conversation about their work and progress).
 
-- [ ] Add a grading component tied to on-time submissions.
-
-- [ ] Consider making the number of on-time submissions and attendance graded Gradebook elements (for example, Canvas assignment groups or columns that count toward the final grade), and update the syllabus grading section and the code/ scripts that build the Gradebook to match.
-
 - [ ] Refine the writing prompts, course schedule, and essay prompts together. Make each prompt clear about what students should read, write, and submit; sequence the writing workshops and drafts so each step prepares students for the next. (added 2026-12-02)
 - [ ] Align writing prompts with planned class discussions. Ask students to bring a claim, a passage that supports it, and a question or counterargument they want the class to debate. (added 2026-12-02)
 
