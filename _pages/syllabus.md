@@ -128,15 +128,15 @@ goals:
 
 grade_breakdown:
 - category: "Essay 1"
-  weight: "18%"
+  weight: "15%"
 - category: "Essay 2"
-  weight: "18%"
+  weight: "20%"
 - category: "Essay 3"
-  weight: "18%"
+  weight: "20%"
 - category: "In-Class Participation"
-  weight: "27%"
+  weight: "25%"
 - category: "Informal Writing"
-  weight: "9%"
+  weight: "10%"
 - category: "On-Time Submissions"
   weight: "10%"
 
@@ -751,7 +751,7 @@ Beyond four absences, each **unexcused** absence subtracts **10 of the 30 points
 
 ### **Assessment**
 
-#### Papers (60%)
+#### Papers (55%)
 
 Three formal essays anchor the semester, and you develop each one through a scaffolded process built around revision.  Papers 1 and 2 run through three stages: a thesis statement, quote list, and rough outline; a complete first draft reviewed by our Writing Fellow; and a substantially revised final draft.  Within each of those papers' 20% of the course grade, the scaffold deliverable counts 10%, the first draft 30%, and the final draft 60%. Paper 3 has no separate outline stage.  You go from the assignment sheet straight to a full first draft, with twelve days to write it, so its 20% divides as 40% first draft and 60% final draft.  Within the final-draft rubrics for Papers 1 and 2, 10 points are reserved for the required Writing Fellow conference and your response to it; Paper 3 has no such requirement and no such points.  In every case the revision carries the majority of the weight, because the revision is where the learning is.  Papers 1 and 2 run 1200 to 1500 words, and Paper 3 runs 1500 to 1800 words.  All assignments must be submitted through Canvas by 10:59 PM Eastern Time on the due date, subject to the flexible submission policy stated above.
 
@@ -773,7 +773,7 @@ The scaffolded deliverables and drafts for each essay fall on the dates below (a
 | Essay 3 first draft (no conference required) | Thursday, December 3 |
 | Essay 3 final draft | Tuesday, December 8 (our last class meeting) |
 
-#### In-Class Participation (30%) {#participation}
+#### In-Class Participation (25%) {#participation}
 
 This is a discussion seminar, so your voice is course material as much as the texts are, and we build the section's thinking together one meeting at a time.  This component has two halves, answering two different questions: *were you here and contributing?* and *how well?*  I wrote the Preparing for Discussion guide so that nobody has to improvise their way into the conversation.  Please read it before the first discussion, and come back to it whenever a text resists you.
 
