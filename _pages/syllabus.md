@@ -176,6 +176,9 @@ schedule:
         dlink: "Participation/IceBreaker"
         points: 10
         submission_types: "written"
+      - dtitle: "Informal Writing: Warmup Handed Out"
+        dlink: "Participation/Warmup"
+        points: 10
     readings:
       - rtitle: "Matt Renwick, “Reading as an Act of Resistance”"
         rlink: "https://readbyexample.substack.com/p/reading-as-an-act-of-resistance"
@@ -206,6 +209,9 @@ schedule:
         dlink: "Participation/IceBreaker"
         points: 10
         submission_types: "written"
+      - dtitle: "Informal Writing: Warmup Due"
+        dlink: "Participation/Warmup"
+        points: 10
       - dtitle: "Informal Writing: Allegory of the Cave Writing Prompt Due"
         dlink: "Participation/Allegory"
         points: 10
