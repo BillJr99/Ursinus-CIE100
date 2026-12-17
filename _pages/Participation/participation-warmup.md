@@ -17,11 +17,11 @@ tags:
 
 ---
 
-The purpose of this assignment is to get to know each other and to make sure you have read the syllabus before the first deadline.
+This assignment helps us get to know each other, and it makes sure you read the syllabus before the first deadline.
 
 ## Personal Survey (5 Pts)
 
-I gave a couple of fun facts about myself in class, but I want to get to know you better.  Please submit answers to the following questions in your Canvas submission for this assignment.  You may also send me a private message on {{ page.info.chatname }}, but that is optional.
+I gave a couple of fun facts about myself in class, but I want to get to know you better.  Please answer the following questions in your Canvas submission for this assignment.  You may also send me a private message on {{ page.info.chatname }}, but that is optional.
 
 1.  Your name as you would like it used in class, and your preferred pronouns (if you would like to share them)
 2.  What is your reason for taking the course?  (Blunt honesty is fine here.)
@@ -32,11 +32,11 @@ I gave a couple of fun facts about myself in class, but I want to get to know yo
 
 ## Syllabus (5 Pts)
 
-Please take a moment to familiarize yourself with [the course syllabus]({{ site.baseurl }}).
+Please read [the course syllabus]({{ site.baseurl }}).
 
 ### Syllabus Quiz
 
-Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so read the parts about late work, when assignments close, the On-Time Submissions category, and final exams week first.  These are the questions it asks about those policies, and you will pick your answers in Canvas:
+Take the Syllabus Quiz in Canvas.  It asks about late work, when assignments close, the On-Time Submissions category, and final exams week, so read those parts of the syllabus first.  Here are the questions. You will choose your answers in Canvas:
 
 1.  How much is taken off a late deliverable for each day it is late?
     - a) 5% per day

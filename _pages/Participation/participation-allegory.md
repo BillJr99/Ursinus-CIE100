@@ -88,7 +88,7 @@ Write a short response, one or two paragraphs, to the two questions below. Say w
 2. Read the two questions below, and jot down a one-sentence answer to each.
 3. Turn those sentences into one claim: the one thing you most want to say. Write it first.
 4. Pick the quote that best supports your claim. Choose a passage whose particular words matter, not just one that happens to mention your subject.
-5. Write your response. If you are not sure how to start, these sentence starters work well (you do not have to use them):
+5. Write your response. If you are not sure how to start, you may use these sentence starters:
    - "Plato's cave suggests that ..., because ..."
    - "When Plato writes, '...' (page ...), the word '...' shows ..."
    - "In my own feed, ... works like the shadows on the wall, because ..."
@@ -114,7 +114,7 @@ Upload one word processed or PDF file to Canvas by the due date on the syllabus:
 
 ## How It Is Graded
 
-The rubric at the bottom of this page is a checklist of everything I look for: a claim, a quote that matters, an answer to each question, and turning in a single, clearly named file on time. If your response matches the Proficient column in every row, you have full credit.
+The rubric at the bottom of this page lists everything I look for: a claim, a quote that matters, an answer to each question, and turning in a single, clearly named file on time. If your response matches the Proficient column in every row, you earn full credit.
 
 ## Self-Check
 
