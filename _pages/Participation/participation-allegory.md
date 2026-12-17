@@ -70,10 +70,10 @@ info:
       proficient: "The claim comes first, then your answer to Question 1, then Question 2, with your quote placed where it supports a point."
     - weight: 5
       description: "Properly named"
-      preemerging: "The file is named something like Document1.docx."
-      beginning: "The file name has your name or the prompt, but not both."
-      progressing: "The file name has both, but not in the required form."
-      proficient: "The file is named Lastname-Allegory.docx or Lastname-Allegory.pdf."
+      preemerging: "The file name gives no clue what it holds, such as Document1.docx."
+      beginning: "The file name gives your name or the prompt, but not both."
+      progressing: "The file name gives your name and the prompt, but it does not follow the convention you use for your other CIE files."
+      proficient: "The file name says whose response it is and which prompt it answers (for example, Lastname-Allegory.pdf), and it follows the same convention you use for all your CIE files."
 
 tags:
   - writingprompt
@@ -107,7 +107,7 @@ The analytic response is the default, but you may use any of the five response g
 
 Upload one word processed or PDF file to Canvas by the due date on the syllabus:
 
-- Name it `Lastname-Allegory.docx` or `Lastname-Allegory.pdf`.
+- Give the file a name that says whose response it is and which prompt it answers, such as `Lastname-Allegory.pdf`. Any reasonable convention is fine, as long as you use the same one for all your CIE files.
 - Put your name at the top.
 - Give the page or line for every quote.
 - End with one line on what AI tools you used and how, or say that you used none.
@@ -124,4 +124,4 @@ Before you submit, check that:
 - You answered both questions.
 - At least one quote has its page or line, and a sentence after it says why those words matter.
 - You named one concrete example from your own feed.
-- The file is named `Lastname-Allegory.docx` or `Lastname-Allegory.pdf`.
+- The file name says whose response it is and which prompt it answers, in the same form as your other CIE files.
