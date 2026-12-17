@@ -423,6 +423,9 @@ schedule:
         points: 30
         rubricpath: "_pages/Assignments/asmt-essay2.md"
         submission_types: "written"
+      - dtitle: "Participation: One-on-One Interview"
+        dlink: "Assignments/Interview"
+        points: 0
     readings:
       - rtitle: "Coates, Between the World and Me, pp. 1-71 (Part I)"
         rlink: false

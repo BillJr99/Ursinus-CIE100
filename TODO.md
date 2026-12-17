@@ -15,8 +15,6 @@
 
 - [ ] Consider proficiency-based grading standards (for example, standards- or specifications-based grading) that reward on-time submissions and consistent, sustained effort across the term. (added 2026-10-29)
 
-- [ ] Add an ungraded interview with each student (a short one-on-one conversation about their work and progress).
-
 - [ ] Refine the writing prompts, course schedule, and essay prompts together. Make each prompt clear about what students should read, write, and submit; sequence the writing workshops and drafts so each step prepares students for the next. (added 2026-12-02)
 - [ ] Align writing prompts with planned class discussions. Ask students to bring a claim, a passage that supports it, and a question or counterargument they want the class to debate. (added 2026-12-02)
 
