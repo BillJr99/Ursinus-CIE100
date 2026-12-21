@@ -195,7 +195,7 @@ schedule:
     readings:
       - rtitle: "Plato, Allegory of the Cave (CIE Reader)"
         rlink: false
-      - rtitle: "Center for Writing and Speaking: Reading to Write"
+      - rtitle: "Writing Center: Reading to Write"
         rlink: "https://www.ursinus.edu/live/files/4030-reading-to-write-ppt-001"
   - week: "0"
     date: "1"
@@ -263,13 +263,13 @@ schedule:
     readings:
       - rtitle: "Essay 1 Assignment Sheet and Sample Essays"
         rlink: false
-      - rtitle: "Center for Writing and Speaking: Choosing and Formatting Quotations"
+      - rtitle: "Writing Center: Formatting Quotations"
         rlink: "https://www.ursinus.edu/live/files/4032-choosing-and-formatting-quotations-ppt-001"
   - week: "2"
     date: "0"
-    title: "Katie Merz, Live the Questions (The Smokestack): Analyzing Visual Materials"
+    title: "Katie Merz, Live the Questions: Visual Materials"
     deliverables:
-      - dtitle: "Informal Writing: Sappho Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Sappho Prompt Handed Out"
         dlink: "Participation/Sappho"
         points: 10
         submission_types: "written"
@@ -282,9 +282,9 @@ schedule:
         rlink: "Participation/ReadingHardTexts"
   - week: "2"
     date: "1"
-    title: "Sappho: Fragments, Longing, and the Survival of Texts"
+    title: "Sappho: Fragments, Longing, and Survival"
     deliverables:
-      - dtitle: "Informal Writing: Sappho Writing Prompt Due"
+      - dtitle: "Informal Writing: Sappho Prompt Due"
         dlink: "Participation/Sappho"
         points: 10
         submission_types: "written"
@@ -297,17 +297,17 @@ schedule:
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Sappho, poems 1-2, 4-5, 8-9, 12-15, 17, 20-21, 37-84, 87-88, 97-100 (Barnard translation)"
+      - rtitle: "Sappho, selected poems (Barnard translation)"
         rlink: false
   - week: "3"
     date: "0"
-    title: "Sappho, Continued: Reconstruction and Interpretation"
+    title: "Sappho, Continued: Reconstruction"
     deliverables:
       - dtitle: "Participation: Evidence Workshop (Paper 1) Due"
         dlink: "Participation/EvidenceWorkshop"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: Islamic Mystic Poetry Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Islamic Poetry Prompt Handed Out"
         dlink: "Participation/IslamicMysticPoetry"
         points: 10
         submission_types: "written"
@@ -336,9 +336,9 @@ schedule:
         rlink: false
   - week: "4"
     date: "0"
-    title: "Islamic Mystic Poetry, Continued: Translation, Tradition, and Context"
+    title: "Islamic Mystic Poetry, Continued: Translation"
     deliverables:
-      - dtitle: "Informal Writing: Islamic Mystic Poetry Writing Prompt Due"
+      - dtitle: "Informal Writing: Islamic Poetry Prompt Due"
         dlink: "Participation/IslamicMysticPoetry"
         points: 10
         submission_types: "written"
@@ -354,7 +354,7 @@ schedule:
     date: "1"
     title: "Plato, Euthyphro: What Is Piety?"
     deliverables:
-      - dtitle: "Informal Writing: Euthyphro Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Euthyphro Prompt Handed Out"
         dlink: "Participation/Euthyphro"
         points: 10
         submission_types: "written"
@@ -365,22 +365,22 @@ schedule:
     date: "0"
     title: "Revision Workshop: From First Draft to Final Draft"
     deliverables:
-      - dtitle: "Informal Writing: Euthyphro Writing Prompt Due"
+      - dtitle: "Informal Writing: Euthyphro Prompt Due"
         dlink: "Participation/Euthyphro"
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Center for Writing and Speaking: Resources for Students"
+      - rtitle: "Writing Center: Resources for Students"
         rlink: "https://www.ursinus.edu/offices/center-for-writing-and-speaking/resources-for-students-/"
   - week: "5"
     date: "1"
-    title: "Euthyphro, Continued: The Dilemma and Its Descendants"
+    title: "Euthyphro, Continued: The Dilemma"
     deliverables:
       - dtitle: "Informal Writing: Draft Four A's (Paper 1) Due"
         dlink: "Participation/DraftFourAs"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: Between the World and Me Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Between the World and Me Prompt Handed Out"
         dlink: "Participation/Coates"
         points: 10
         submission_types: "written"
@@ -389,9 +389,9 @@ schedule:
         rlink: false
   - week: "6"
     date: "0"
-    title: "Coates, Between the World and Me, Part I: The Body and the Dream"
+    title: "Coates, Between the World and Me, Part I"
     deliverables:
-      - dtitle: "Informal Writing: Between the World and Me Writing Prompt Due"
+      - dtitle: "Informal Writing: Between the World and Me Prompt Due"
         dlink: "Participation/Coates"
         points: 10
         submission_types: "written"
@@ -401,7 +401,7 @@ schedule:
         rubricpath: "_pages/Assignments/asmt-essay1.md"
         submission_types: "written"
     readings:
-      - rtitle: "Coates, Between the World and Me, pp. 1-71 (Part I)"
+      - rtitle: "Coates, Between the World and Me, pp. 1-71"
         rlink: false
       - rtitle: "Essay 2 Assignment Sheet and Sample Student Essays"
         rlink: false
@@ -427,13 +427,13 @@ schedule:
         dlink: "Assignments/Interview"
         points: 0
     readings:
-      - rtitle: "Coates, Between the World and Me, pp. 1-71 (Part I)"
+      - rtitle: "Coates, Between the World and Me, pp. 1-71"
         rlink: false
   - week: "8"
     date: "0"
-    title: "Coates, Between the World and Me, Part II: The Mecca"
+    title: "Coates, Between the World and Me, Part II"
     deliverables:
-      - dtitle: "Participation: Counterargument and Concession Workshop Handed Out"
+      - dtitle: "Participation: Counterargument Workshop Handed Out"
         dlink: "Participation/Counterargument"
         points: 10
         submission_types: "written"
@@ -441,37 +441,37 @@ schedule:
         dlink: "Participation/ThesisWorkshop"
         points: 10
         submission_types: "written"
-      - dtitle: "Essay 2: Thesis Statement, Quote List, and Rough Outline Handed Out"
+      - dtitle: "Essay 2: Thesis, Quotes, and Outline Handed Out"
         dlink: "Assignments/Essay2"
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Coates, Between the World and Me, pp. 73-132 (Part II)"
+      - rtitle: "Coates, Between the World and Me, pp. 73-132"
         rlink: false
   - week: "8"
     date: "1"
-    title: "Coates, Between the World and Me, Part III: Legacy and Hope"
+    title: "Coates, Between the World and Me, Part III"
     deliverables:
-      - dtitle: "Participation: Counterargument and Concession Workshop Due"
+      - dtitle: "Participation: Counterargument Workshop Due"
         dlink: "Participation/Counterargument"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: Genesis Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Genesis Prompt Handed Out"
         dlink: "Participation/Genesis"
         points: 10
         submission_types: "written"
-      - dtitle: "Essay 2: Thesis Statement, Quote List, and Rough Outline Due"
+      - dtitle: "Essay 2: Thesis, Quotes, and Outline Due"
         dlink: "Assignments/Essay2"
         points: 10
         submission_types: "written"
     readings:
-      - rtitle: "Coates, Between the World and Me, pp. 133-end (Part III)"
+      - rtitle: "Coates, Between the World and Me, pp. 133-end"
         rlink: false
   - week: "10"
     date: "0"
     title: "Genesis 1-11: Creation, Naming, and Babel"
     deliverables:
-      - dtitle: "Informal Writing: Genesis Writing Prompt Due"
+      - dtitle: "Informal Writing: Genesis Prompt Due"
         dlink: "Participation/Genesis"
         points: 10
         submission_types: "written"
@@ -491,7 +491,7 @@ schedule:
     date: "1"
     title: "Genesis 12-22 and Revision Workshop"
     deliverables:
-      - dtitle: "Informal Writing: Darwin Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Darwin Prompt Handed Out"
         dlink: "Participation/Darwin"
         points: 10
         submission_types: "written"
@@ -505,13 +505,13 @@ schedule:
         rlink: false
   - week: "11"
     date: "0"
-    title: "Darwin: Descent with Modification and Evolution Beyond Biology"
+    title: "Darwin: Descent with Modification"
     deliverables:
-      - dtitle: "Informal Writing: Darwin Writing Prompt Due"
+      - dtitle: "Informal Writing: Darwin Prompt Due"
         dlink: "Participation/Darwin"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: McPhee Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: McPhee Prompt Handed Out"
         dlink: "Participation/McPhee"
         points: 10
         submission_types: "written"
@@ -522,7 +522,7 @@ schedule:
     date: "1"
     title: "McPhee: Basin and Range and Deep Time"
     deliverables:
-      - dtitle: "Informal Writing: McPhee Writing Prompt Due"
+      - dtitle: "Informal Writing: McPhee Prompt Due"
         dlink: "Participation/McPhee"
         points: 10
         submission_types: "written"
@@ -530,7 +530,7 @@ schedule:
         dlink: "Participation/DraftFourAs"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: Deloria Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Deloria Prompt Handed Out"
         dlink: "Participation/Deloria"
         points: 10
         submission_types: "written"
@@ -541,9 +541,9 @@ schedule:
         rlink: false
   - week: "12"
     date: "0"
-    title: "Deloria: God Is Red, the Sacredness of Place, and Essay 3 Brainstorming Workshop"
+    title: "Deloria: God Is Red and Essay 3 Workshop"
     deliverables:
-      - dtitle: "Informal Writing: Deloria Writing Prompt Due"
+      - dtitle: "Informal Writing: Deloria Prompt Due"
         dlink: "Participation/Deloria"
         points: 10
         submission_types: "written"
@@ -555,13 +555,13 @@ schedule:
     readings:
       - rtitle: "Deloria selections (CIE Reader)"
         rlink: false
-      - rtitle: "McLuhan selections (CIE Reader) and Forster, The Machine Stops (CIE Reader)"
+      - rtitle: "McLuhan and Forster selections (CIE Reader)"
         rlink: false
   - week: "12"
     date: "1"
-    title: "CIE Common Event: Docent-Led Tour at the Berman Museum of Art (No Regular Class: The Common Event Replaces It; We Meet at the Museum)"
+    title: "CIE Common Event: Berman Museum Tour"
     deliverables:
-      - dtitle: "Informal Writing: McLuhan Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: McLuhan Prompt Handed Out"
         dlink: "Participation/McLuhan"
         points: 10
         submission_types: "written"
@@ -584,7 +584,7 @@ schedule:
     date: "0"
     title: "McLuhan: The Medium Is the Message"
     deliverables:
-      - dtitle: "Informal Writing: McLuhan Writing Prompt Due"
+      - dtitle: "Informal Writing: McLuhan Prompt Due"
         dlink: "Participation/McLuhan"
         points: 10
         submission_types: "written"
@@ -603,7 +603,7 @@ schedule:
     date: "0"
     title: "McLuhan, Continued: Media as Environments"
     deliverables:
-      - dtitle: "Informal Writing: The Machine Stops Writing Prompt Handed Out"
+      - dtitle: "Informal Writing: Machine Stops Prompt Handed Out"
         dlink: "Participation/Forster"
         points: 10
         submission_types: "written"
@@ -635,9 +635,9 @@ schedule:
         rlink: false
   - week: "15"
     date: "0"
-    title: "Forster, Continued, and Final Revision Workshop (Tuesday 12/8 Follows a Thursday Schedule)"
+    title: "Forster and Final Revision Workshop"
     deliverables:
-      - dtitle: "Informal Writing: The Machine Stops Writing Prompt Due"
+      - dtitle: "Informal Writing: Machine Stops Prompt Due"
         dlink: "Participation/Forster"
         points: 10
         submission_types: "written"
