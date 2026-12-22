@@ -166,7 +166,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a5100f
 DTSTAMP:20260908T000000Z
 DTSTART;VALUE=DATE:20260908
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Sappho Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Sappho Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -175,7 +175,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51010
 DTSTAMP:20260910T000000Z
 DTSTART;VALUE=DATE:20260910
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Sappho Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Sappho Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -211,7 +211,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51014
 DTSTAMP:20260915T000000Z
 DTSTART;VALUE=DATE:20260915
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Islamic Mystic Poetry Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Islamic Poetry Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -238,7 +238,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51017
 DTSTAMP:20260922T000000Z
 DTSTART;VALUE=DATE:20260922
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Islamic Mystic Poetry Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Islamic Poetry Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -256,7 +256,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51019
 DTSTAMP:20260924T000000Z
 DTSTART;VALUE=DATE:20260924
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Euthyphro Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Euthyphro Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -265,7 +265,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a5101a
 DTSTAMP:20260929T000000Z
 DTSTART;VALUE=DATE:20260929
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Euthyphro Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Euthyphro Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -283,7 +283,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a5101c
 DTSTAMP:20261001T000000Z
 DTSTART;VALUE=DATE:20261001
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Between the World and Me Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Between the World and Me Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -292,7 +292,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a5101d
 DTSTAMP:20261006T000000Z
 DTSTART;VALUE=DATE:20261006
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Between the World and Me Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Between the World and Me Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -346,7 +346,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51023
 DTSTAMP:20261020T000000Z
 DTSTART;VALUE=DATE:20261020
-SUMMARY:CIE100 Common Intellectual Experience: Participation: Counterargument and Concession Workshop Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Participation: Counterargument Workshop Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -364,7 +364,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51025
 DTSTAMP:20261020T000000Z
 DTSTART;VALUE=DATE:20261020
-SUMMARY:CIE100 Common Intellectual Experience: Essay 2: Thesis Statement, Quote List, and Rough Outline Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Essay 2: Thesis, Quotes, and Outline Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -373,7 +373,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51026
 DTSTAMP:20261022T000000Z
 DTSTART;VALUE=DATE:20261022
-SUMMARY:CIE100 Common Intellectual Experience: Participation: Counterargument and Concession Workshop Due
+SUMMARY:CIE100 Common Intellectual Experience: Participation: Counterargument Workshop Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -382,7 +382,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51027
 DTSTAMP:20261022T000000Z
 DTSTART;VALUE=DATE:20261022
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Genesis Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Genesis Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -391,7 +391,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51028
 DTSTAMP:20261022T000000Z
 DTSTART;VALUE=DATE:20261022
-SUMMARY:CIE100 Common Intellectual Experience: Essay 2: Thesis Statement, Quote List, and Rough Outline Due
+SUMMARY:CIE100 Common Intellectual Experience: Essay 2: Thesis, Quotes, and Outline Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -400,7 +400,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51029
 DTSTAMP:20261103T000000Z
 DTSTART;VALUE=DATE:20261103
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Genesis Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Genesis Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -427,7 +427,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a5102c
 DTSTAMP:20261105T000000Z
 DTSTART;VALUE=DATE:20261105
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Darwin Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Darwin Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -445,7 +445,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a5102e
 DTSTAMP:20261110T000000Z
 DTSTART;VALUE=DATE:20261110
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Darwin Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Darwin Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -454,7 +454,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a5102f
 DTSTAMP:20261110T000000Z
 DTSTART;VALUE=DATE:20261110
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: McPhee Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: McPhee Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -463,7 +463,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51030
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261112
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: McPhee Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: McPhee Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -481,7 +481,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51032
 DTSTAMP:20261112T000000Z
 DTSTART;VALUE=DATE:20261112
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Deloria Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Deloria Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -490,7 +490,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51033
 DTSTAMP:20261117T000000Z
 DTSTART;VALUE=DATE:20261117
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Deloria Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Deloria Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -508,7 +508,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51035
 DTSTAMP:20261119T000000Z
 DTSTART;VALUE=DATE:20261119
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: McLuhan Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: McLuhan Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -544,7 +544,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51039
 DTSTAMP:20261124T000000Z
 DTSTART;VALUE=DATE:20261124
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: McLuhan Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: McLuhan Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -571,7 +571,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a5103c
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: The Machine Stops Writing Prompt Handed Out
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Machine Stops Prompt Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -607,7 +607,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-00e8d4a51040
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
-SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: The Machine Stops Writing Prompt Due
+SUMMARY:CIE100 Common Intellectual Experience: Informal Writing: Machine Stops Prompt Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
