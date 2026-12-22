@@ -739,6 +739,13 @@ CIE is a four-credit course that meets for two and a half hours each week (Tuesd
 
 Our conversation this semester moves from the ancient world to the doorstep of our own.  We will read Plato's Allegory of the Cave and Euthyphro, Adichie's *Dear Ijeawele*, the poetry of Sappho and of the Islamic mystics, Coates' *Between the World and Me*, Genesis in Robert Alter's translation, and selections from Darwin, McPhee, Deloria, McLuhan, and Forster.  The CIE Reader, available through eCampus along with the other texts, contains the selections not published as standalone books.  The college recognizes that temporary financial hardships can impact students' access to course materials; [BEAR2BEAR](https://www.ursinus.edu/offices/financial-aid-and-scholarships/bear2bear-student-emergency-fund/) funds can be used for textbooks.  Please contact the CIE Chair, Diane Skorina, at [dskorina@ursinus.edu](mailto:dskorina@ursinus.edu) if you need assistance.
 
+### **Schedule notes**
+
+- Read Sappho poems 1-2, 4-5, 8-9, 12-15, 17, 20-21, 37-84, 87-88, and 97-100 in the Barnard translation.
+- The CIE Common Event is a docent-led tour. There is no regular class that day; we meet at the Berman Museum of Art.
+- Tuesday 12/8 follows a Thursday schedule.
+- The McLuhan and Forster reading includes The Machine Stops.
+
 ### **Writing Fellow**
 
 Our section is fortunate to be paired with Writing Fellow Vienna Gurev ([vigurev@ursinus.edu](mailto:vigurev@ursinus.edu)), a trained peer writing tutor who will work with you across the drafting and revision process.  **For Essays 1 and 2 the conference is required and graded.**  You must meet with her in person between the first and final drafts, and one row of that essay's rubric rewards having met **and** a final draft that visibly responds to the conversation.  Attending without revising earns only partial credit on that row, and so does revising without attending.  Please sign up early, because Vienna sees the whole section within each window, and those windows are 19 days for Essay 1 and 21 days for Essay 2.  **Essay 3 has no required conference**; you are welcome to book one, but it is not part of that essay's grade.
