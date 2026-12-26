@@ -18,14 +18,14 @@ tags:
 
 ---
 
-Please read the questions below and answer them in marginalia form, at about the length of a 1-2 paragraph response.  Choose two short passages, quote each, and annotate each with an observation, a question, and a connection.  Then write one aphorism of your own that distills your reading, and add a counterargument note against it, with a quote behind the objection.  McLuhan wrote in aphorisms, so here's your chance to try his own method on him.  Submit your annotations and aphorism through Canvas by the due date on the syllabus.
+McLuhan wrote in aphorisms, so here's your chance to try his own method on him!  Please read the questions below and answer them in marginalia form, at about the length of a 1-2 paragraph response.  Choose two short passages, quote each, and annotate each with an observation, a question, and a connection.  Then, write one aphorism of your own that distills your reading, and add a counterargument note against it, with a quote behind the objection.  Please submit your annotations and aphorism through Canvas by the due date on the syllabus.
 
-Marginalia is the default for Question 1, and for that one you may use any of the other four instead (analytic, letter, dialogue, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)) as long as the quote and counterargument are both present.  The remaining question asks for a specific artifact we use in class, so please submit that one in the form described.
+I suggest marginalia for Question 1, but you may use any of the other four genres for that one (analytic, letter, dialogue, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)), as long as the quote and counterargument are both present.  Question 2 asks for something specific that we'll use in class, so please submit that one in the form described.
 
 For help getting through the reading, see [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts).
 
 ## Writing Prompt
 
-1.  McLuhan claims that the medium is the message: that the form of a medium shapes us more deeply than any content it carries, and that the content distracts us from noticing.  Restate this claim in your own words with a quotation, and discuss the strongest objection to it that you can think of.
+1.  McLuhan claims that the medium is the message: the form of a medium shapes us more deeply than any content it carries, and the content distracts us from noticing.  Restate this claim in your own words with a quotation.  What is the strongest objection to it that you can think of?
 
-2.  Pick one medium you use daily and audit its message apart from any content, in a four-column grid we use in class.  Label the columns attention, body, sense of time, and relationships, and in each one write what the medium trains that thing to do.  Beneath the grid, answer in prose: where would a conversational AI fit in McLuhan's framework, and what might its message be, independent of anything it says?
+2.  Pick one medium that you use every day.  If we set its content aside, what is its message?  Work this out in a four-column grid, which we'll use in class.  Label the columns attention, body, sense of time, and relationships, and in each one write what the medium trains that thing to do.  Beneath the grid, answer in prose: where would a conversational AI fit in McLuhan's framework, and what might its message be, independent of anything it says?

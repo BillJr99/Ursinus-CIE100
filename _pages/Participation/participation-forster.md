@@ -18,14 +18,14 @@ tags:
 
 ---
 
-Please read the questions below and answer them in a letter addressed to the author, about as long as a 1-2 paragraph response.  Write back to Forster in your own voice, quote the story at least once in support of what you say, and raise one respectful counterargument, supported by a quote, that he would have to answer.  Submit your letter through Canvas by the due date on the syllabus.
+Please read the questions below and answer them in a letter addressed to the author, about as long as a 1-2 paragraph response.  Write back to Forster in your own voice, and quote the story at least once to support what you say.  Then, raise one respectful counterargument, supported by a quote, that he would have to answer.  Please submit your letter through Canvas by the due date on the syllabus.
 
-The letter is the default form for Question 1, and for that one you may swap in any of the other four genres (analytic, dialogue, marginalia+aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)) as long as your response still carries a quote and a counterargument.  The remaining question asks for a specific artifact we use in class, so please submit that one in the form described.
+I suggest a letter for Question 1, but you may use any of the other four genres for that one (analytic, dialogue, marginalia+aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)), as long as your response still includes a quote and a counterargument.  Question 2 asks for something specific that we'll use in class, so please submit that one in the form described.
 
 If you want help with the reading itself, [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts) is the place to start.
 
 ## Writing Prompt
 
-1.  Forster published this story in 1909, and yet it anticipates video calls, content feeds, and lives mediated entirely by machines.  Which prediction unsettles you most, and why?  Quote the passage.  What has Vashti lost, and why does she not notice the loss?
+1.  Forster published this story in 1909, and yet it anticipates video calls, content feeds, and lives mediated entirely by machines.  Which of his predictions unsettles you most, and why?  Please quote the passage.  What has Vashti lost, and why doesn't she notice?
 
-2.  Kuno warns that the Machine stops.  Draw a Personal Machine Map, which we use in class: put at the center the system whose silent functioning your daily life most depends upon, radiate three dependencies out from it, and write one sentence per dependency naming what would fail if it stopped.  Beneath the map, answer in prose: what would its stopping reveal about you, and is Forster's ending a warning, a hope, or both?
+2.  Kuno warns that the Machine stops.  What is the system that your own daily life quietly depends upon most?  Draw a Personal Machine Map, which we'll use in class: put that system at the center, draw three dependencies radiating out from it, and write one sentence for each about what would fail if it stopped.  Beneath the map, answer in prose: what would its stopping reveal about you?  Is Forster's ending a warning, a hope, or both?

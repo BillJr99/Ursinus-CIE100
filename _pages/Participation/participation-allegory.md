@@ -82,7 +82,7 @@ tags:
 
 ## What to Do
 
-Write a short response, one or two paragraphs, to the two questions below. Say what you actually think, and back it up with at least one quote from Plato. Plan on about an hour, including a second look at the reading.
+Please write a short response, one or two paragraphs, to the two questions below. I'd like to know what you actually think, so tell me, and back it up with at least one quote from Plato. Plan on about an hour, including a second look at the reading.
 
 1. Reread the Allegory of the Cave and mark two or three passages whose exact words stand out to you. If the reading itself is giving you trouble, start with [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts).
 2. Read the two questions below, and jot down a one-sentence answer to each.
@@ -94,14 +94,14 @@ Write a short response, one or two paragraphs, to the two questions below. Say w
    - "In my own feed, ... works like the shadows on the wall, because ..."
 6. Read it once out loud, then use the Self-Check below.
 
-For the first few weeks I ask only for a claim and a quote to support it. Starting with the Islamic Mystic Poetry response, I will also ask you to take on a counterargument, and we will practice that together first, in the Counterargument and Concession workshop.
+For the first few weeks, I'm asking only for a claim and a quote to support it. Starting with the Islamic Mystic Poetry response, I'll also ask you to take on a counterargument, and we'll practice that together first in the Counterargument and Concession workshop.
 
-The analytic response is the default, but you may use any of the five response genres instead (analytic, letter, dialogue, marginalia plus aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)), as long as you still give me a claim and a quote.
+I suggest an analytic response here, but you may use any of the five response genres (analytic, letter, dialogue, marginalia plus aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)), as long as you still give me a claim and a quote.
 
 ### The Questions
 
-1. Plato describes prisoners who mistake shadows for reality, and a freed prisoner whose eyes ache in the light of the sun. In your own words, what do the chains, the shadows, the fire and the ascent each represent? Why do you think the freed prisoner returns to the cave, and what reception does Plato predict?
-2. Think about the personalized feeds you scroll every day. In what ways might recommendation algorithms project shadows on your wall, and who are the puppeteers carrying objects in front of the fire? Is leaving this cave possible today, and would you actually want to? Bring one concrete example from your own feed (a recommended video, a trend, an ad) that you are ready to discuss.
+1. Plato describes prisoners who mistake shadows for reality, and a freed prisoner whose eyes ache in the light of the sun. In your own words, what do the chains, the shadows, the fire and the ascent each represent? Why do you think the freed prisoner goes back to the cave, and how does Plato expect the others to receive him?
+2. Think about the personalized feeds you scroll every day. How might recommendation algorithms project shadows on your wall, and who are the puppeteers carrying objects in front of the fire? Is it possible to leave this cave today, and would you actually want to? Please bring one concrete example from your own feed (a recommended video, a trend, an ad) that you are ready to discuss.
 
 ## What to Turn In
 
@@ -114,7 +114,7 @@ Upload one word processed or PDF file to Canvas by the due date on the syllabus:
 
 ## How It Is Graded
 
-The rubric at the bottom of this page lists everything I look for: a claim, a quote that matters, an answer to each question, and turning in a single, clearly named file on time. If your response matches the Proficient column in every row, you earn full credit.
+The rubric at the bottom of this page lists everything I look for: a claim, a quote that matters, an answer to each question, and a single, clearly named file turned in on time. If your response matches the Proficient column in every row, you'll earn full credit.
 
 ## Self-Check
 

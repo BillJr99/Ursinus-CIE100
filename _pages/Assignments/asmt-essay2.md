@@ -10,7 +10,7 @@ info:
   purpose: "To bring texts from different traditions and centuries into real conversation about what we owe the people, faiths, and institutions that shape us."
   tilt:
     task: "Write a 1200-1500 word MLA essay advancing an arguable thesis that centers on Coates' Between the World and Me and brings it into conversation with at least one of Sappho, the Islamic mystic poets, or Euthyphro, built through the draft-and-revision process."
-    criteria: "I assess your thesis, how you develop the argument, how you bring Coates into conversation with your second text, your organization, and your citations.  The revision itself carries real weight; the rubric below has the full breakdown."
+    criteria: "I'll look at your thesis, how you develop the argument, how you bring Coates into conversation with your second text, your organization, and your citations.  I'll also look closely at your revision, and the rubric below has the full breakdown."
   submission: "Please submit a word processed or PDF document through Canvas by the due date on the syllabus."
   goals:
     - To formulate a clear, arguable thesis statement about questions of justice, obligation, and community
@@ -70,31 +70,33 @@ tags:
 
 ---
 
-In this second essay of 1200 to 1500 words, please construct an argument about Coates' *Between the World and Me* that brings it into conversation with at least one of our other recent texts: Sappho, the Islamic mystic poets, or Plato's *Euthyphro*.  Coates is required, and he is the center of the essay; the second text is there to press on him, sharpen him, or complicate him.  The essay takes up the second core question of the course, how should we live together, by asking what we owe the people, traditions, and institutions that shape us.
+In this second essay of 1200 to 1500 words, I'd like you to build an argument about Coates' *Between the World and Me* that brings it into conversation with at least one of our other recent texts: Sappho, the Islamic mystic poets, or Plato's *Euthyphro*.  Coates is required, and he is the center of the essay.  Your second text is there to press on him, sharpen him, or complicate him.  We'll take up the second core question of the course, how should we live together, by asking what we owe the people, traditions, and institutions that shape us.
 
 ## Prompt
 
-Choose **one** of the following options.  Whichever option you choose, your essay must engage *Between the World and Me* closely, advance a specific, arguable thesis and support it with carefully selected quotations from the texts, cited in MLA format.
+Please choose **one** of the following options.  Whichever option you choose, your essay must engage *Between the World and Me* closely, make a specific, arguable claim (your thesis), and support it with carefully selected quotations from the texts, cited in MLA format.
 
-1.  Euthyphro confidently prosecutes his own father in the name of piety, while Coates writes to his son about a Dream his country refuses to question.  Construct an argument about when loyalty to inherited frameworks (family, faith, nation, or culture) should yield to questioning, engaging both texts.  What does Socratic questioning look like when the stakes are as embodied as Coates insists they are?
+1.  Euthyphro confidently prosecutes his own father in the name of piety, while Coates writes to his son about a Dream his country refuses to question.  When should our loyalty to the frameworks we inherit (family, faith, nation, or culture) yield to questioning?  Make an argument that engages both texts.  What does Socratic questioning look like when the stakes are as embodied as Coates insists they are?
 
-2.  Sappho and the Islamic mystic poets write longing in the language of the body, and Coates writes fear and love through the body as well.  Construct an argument about how embodiment shapes what we owe one another, engaging Coates and at least one of the poets.  Does taking the body seriously change what justice or care requires?
+2.  Sappho and the Islamic mystic poets write about longing in the language of the body, and Coates writes about fear and love through the body as well.  How does living in a body shape what we owe one another?  Make an argument that engages Coates and at least one of the poets.  Does taking the body seriously change what justice or care requires?
 
-3.  Apply the Socratic method of *Euthyphro* to a value at the center of *Between the World and Me*, such as the Dream, safety, or hope.  Construct an argument about what that value turns out to mean when subjected to the kind of definitional pressure Socrates applies, and whether it survives the examination.
+3.  Choose a value at the center of *Between the World and Me*, such as the Dream, safety, or hope, and question it the way Socrates questions piety in *Euthyphro*.  What does that value turn out to mean when we press for a definition, and does it survive the examination?  Make an argument about what you find.
 
 ## Scaffolded Deliverables
 
-You will build this essay in three stages, and those stages together make up the 100 points.  The thesis statement, quote list, and rough outline are worth 10 points, the complete first draft is worth 30 points, and the revised final draft is worth 60 points.  You must meet **in person** with our Writing Fellow between the first and final drafts, and your final draft has to respond substantively to that conversation.  Cosmetic edits don't count as revision.  That meeting is one row of the rubric, and the row rewards both parts together: meeting with her and a final draft that visibly responds to the conversation.  Doing only one of the two earns only partial credit on that row.  Please name the change the conference produced in your revision memo.  Book your conference early, because the whole section shares one Writing Fellow.
+You'll build this essay in three stages, which together make up the 100 points.  The thesis statement, quote list, and rough outline are worth 10 points, the complete first draft is worth 30 points, and the revised final draft is worth 60 points.
+
+Between your first and final drafts, please meet **in person** with our Writing Fellow.  This meeting is required, and your final draft has to respond substantively to that conversation (cosmetic edits don't count as revision).  One row of the rubric covers both parts together: meeting with her, and a final draft that visibly responds to the conversation.  Doing only one of the two earns only partial credit on that row.  In your revision memo, please name the change that came out of your conference, so that the credit is easy for me to see.  Our whole section shares one Writing Fellow, so please book early!
 
 1.  **Thesis Statement, Quote List, and Rough Outline.**  A one to two sentence working thesis, a list of four to six quotations (with page numbers) drawn from Coates and at least one other text, and a paragraph-level outline.  The Quote-and-Point Sheet below is a place to start it.
 2.  **First Draft.**  A complete draft of the full 1200 to 1500 words, and not a partial sketch.
-3.  **Final Draft.**  The revised essay, accompanied by a brief (one paragraph) revision memo describing what you changed and why.
+3.  **Final Draft.**  Your revised essay, along with a brief (one paragraph) revision memo telling me what you changed and why.
 
 ### Starting the Quote List: A Quote-and-Point Sheet
 
-This sheet starts the quote list above.  Choose three quotations: two that could support a claim, and one that pushes back on it.  At least one of the three should come from Coates.  For each one, write the page, the exact words you will analyze, one sentence of analysis (why *these* words and not others), and one sentence naming the point it could support.  In the terms of a MEAL paragraph (Main idea, Evidence, Analysis, Link), those last two sentences are the Analysis and the Main idea, so every row here is the start of a paragraph.
+Let's get your quote list started.  Choose three quotations: two that could support a claim, and one that pushes back on it.  At least one of the three should come from Coates.  For each one, write the page, the exact words you will analyze, one sentence of analysis (why *these* words and not others), and one sentence naming the point it could support.  If you think of a MEAL paragraph (Main idea, Evidence, Analysis, Link), those last two sentences are the Analysis and the Main idea, so every row here is the start of a paragraph!
 
-Essay 2 rewards how you handle the passages that disagree with you, which is why the third quotation is not optional.  Then draft a provisional thesis.  It will probably change, and that is why it is provisional.  You may fill this in on paper, in a document, or by dictation.
+The third quotation is not optional, because this essay asks you to work with the passages that disagree with you.  Once you have all three, draft a provisional thesis.  It will probably change, and that's fine.  You may fill this in on paper, in a document, or by dictation.
 
 ```text
 QUOTE-AND-POINT SHEET (Essay 2 brainstorm)

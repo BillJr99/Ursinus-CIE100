@@ -10,7 +10,7 @@ info:
   purpose: "To turn close reading into a specific, arguable claim by asking what it takes to see the world, and ourselves, more clearly."
   tilt:
     task: "Write a 1200-1500 word MLA essay that advances a contestable thesis on one of the prompts, grounded in close reading of Plato, Adichie, and/or Merz, and built through the draft-and-revision process."
-    criteria: "I assess your thesis, how you develop the argument, how you use and synthesize textual evidence, your organization, and your citations.  The revision itself carries real weight; the rubric below has the full breakdown."
+    criteria: "I'll look at your thesis, how you develop the argument, how you use and synthesize textual evidence, your organization, and your citations.  I'll also look closely at your revision, and the rubric below has the full breakdown."
   submission: "Submit a word processed or PDF document through Canvas by the due date on the syllabus."
   goals:
     - To formulate a clear, arguable thesis statement
@@ -70,25 +70,27 @@ tags:
 
 ---
 
-In this first essay of 1200 to 1500 words, please construct an argument grounded in close reading of the texts we have discussed so far: Plato's Allegory of the Cave, Adichie's *Dear Ijeawele*, and Katie Merz's *Live the Questions*.  The essay takes up the first core question of the course, what should matter to me, by asking what it takes to see the world, and ourselves, more clearly.
+In this first essay of 1200 to 1500 words, I'd like you to build an argument from a close reading of the texts we have discussed so far: Plato's Allegory of the Cave, Adichie's *Dear Ijeawele*, and Katie Merz's *Live the Questions*.  We'll take up the first core question of the course, what should matter to me, by asking what it takes to see the world, and ourselves, more clearly.
 
 ## Prompt
 
-Choose **one** of the following options.  Whichever option you choose, your essay must advance a specific, arguable thesis and support it with carefully selected quotations from the text(s), cited in MLA format.
+Please choose **one** of the following options.  Whichever option you choose, your essay must make a specific, arguable claim (your thesis) and support it with carefully selected quotations from the text(s), cited in MLA format.
 
-1.  Plato and Adichie both describe a process of unlearning.  The prisoner has to turn away from the shadows, and Ijeawele's daughter has to be raised against the grain of the "conditioning" her culture supplies.  Construct an argument about what a real education requires, grounded in close reading of one or both texts.  You are welcome, though not required, to test your argument against an example of unlearning from your own experience or from contemporary life.
+1.  Plato and Adichie both describe a process of unlearning.  The prisoner has to turn away from the shadows, and Ijeawele's daughter has to be raised against the grain of the "conditioning" her culture supplies.  What does a real education require?  Make an argument grounded in close reading of one or both texts.  You are welcome, though not required, to test your argument against an example of unlearning from your own experience or from contemporary life.
 
-2.  The freed prisoner returns to the cave at real personal risk, and Adichie writes a letter she knows the very people it hopes to help may resist.  Construct an argument about what people who come to see differently owe the communities they came from, and about what limits, if any, bound that obligation.
+2.  The freed prisoner returns to the cave at real personal risk, and Adichie writes her letter knowing that the very people it hopes to help may resist it.  When we come to see something differently, what do we owe the communities we came from?  Make an argument about that obligation, and about what limits, if any, it has.
 
-3.  Katie Merz's *Live the Questions* poses its questions in glyphs and images instead of sentences.  Using the Smokestack installation alongside one written text from this unit, construct an argument about how visual and written texts pose questions differently, and about what each form can do that the other cannot.
+3.  Katie Merz's *Live the Questions* asks its questions in glyphs and images instead of sentences.  Using the Smokestack installation alongside one written text from this unit, make an argument about how visual and written texts pose questions differently.  What can each form do that the other cannot?
 
 ## Scaffolded Deliverables
 
-You will develop this essay in three stages, and together those stages make up the 100 points of this assignment.  The thesis statement, quote list, and rough outline are worth 10 points, the complete first draft is worth 30 points, and the revised final draft is worth 60 points.  You must meet **in person** with our Writing Fellow between the first and final drafts, and your final draft has to respond substantively to that conversation.  Cosmetic edits don't count as revision.  That meeting is one row of the rubric, and the row rewards both parts together: meeting with her and a final draft that visibly responds to the conversation.  Doing only one of the two earns only partial credit on that row.  Please name the change the conference produced in your revision memo, so the credit is easy for me to see.  Book early, since the whole section shares one Writing Fellow.
+You'll develop this essay in three stages, which together make up the 100 points of this assignment.  The thesis statement, quote list, and rough outline are worth 10 points, the complete first draft is worth 30 points, and the revised final draft is worth 60 points.
+
+Between your first and final drafts, please meet **in person** with our Writing Fellow.  This meeting is required, and your final draft has to respond substantively to that conversation (cosmetic edits don't count as revision).  One row of the rubric covers both parts together: meeting with her, and a final draft that visibly responds to the conversation.  Doing only one of the two earns only partial credit on that row.  In your revision memo, please name the change that came out of your conference, so that the credit is easy for me to see.  Our whole section shares one Writing Fellow, so please book early!
 
 1.  **Thesis Statement, Quote List, and Rough Outline.**  A one to two sentence working thesis, a list of four to six quotations (with page numbers) that you expect to use as evidence, and a paragraph-level outline.
-2.  **First Draft.**  A complete draft of the full 1200 to 1500 words, and not a partial sketch.  The more complete your draft is, the more useful your Writing Fellow conference will be.
-3.  **Final Draft.**  The revised essay, accompanied by a brief (one paragraph) revision memo describing what you changed and why.
+2.  **First Draft.**  A complete draft of the full 1200 to 1500 words, and not a partial sketch.  The more complete your draft is, the more you'll get out of your Writing Fellow conference.
+3.  **Final Draft.**  Your revised essay, along with a brief (one paragraph) revision memo telling me what you changed and why.
 
 ## Academic Honesty
 

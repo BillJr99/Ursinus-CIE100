@@ -18,14 +18,14 @@ tags:
 
 ---
 
-Please read the questions below and answer them in a 1-2 paragraph analytic response.  Say what you think, support it with at least one quote from the text, and then give a counterargument or alternative viewpoint a brief hearing, with a quote behind that too.  Submit your response through Canvas by the due date on the syllabus.
+Please read the questions below and answer them in a 1-2 paragraph analytic response.  Tell me what you think, and support it with at least one quote from the text.  Then, give a counterargument or alternative viewpoint a brief hearing, with a quote behind that, too.  Please submit your response through Canvas by the due date on the syllabus.
 
-Analytic is the default genre for McPhee, but you may swap in any of the other four (letter, dialogue, marginalia+aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)) so long as the quote and counterargument requirements are still met.
+I suggest an analytic response for McPhee, but you may use any of the other four genres (letter, dialogue, marginalia+aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)), so long as you still include the quote and the counterargument.
 
-If the reading is what's slowing you down, please see [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts).
+If you're having trouble with the reading, please see [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts).
 
 ## Writing Prompt
 
-1.  McPhee asks you to imagine spans of time that no one can feel.  Choose a passage where he makes deep time something you can touch, such as the unconformity at Carlin Canyon, and discuss what his comparison helps you understand and what it hides.  Does he finally leave you feeling that you have grasped deep time, or that you cannot?
+1.  McPhee asks you to imagine spans of time that no one can feel.  Choose a passage where he makes deep time something you can touch, such as the unconformity at Carlin Canyon.  What does his comparison help you understand, and what does it hide?  By the end, do you feel that you have grasped deep time, or that you cannot?
 
-2.  The Perkiomen Creek flooded during Hurricane Ida in 2021, and people here still remember it.  Set an event like that beside the time scale McPhee describes.  Where in your own community can you read a long history in the land, in a road cut, a creek bed, or the stone of a building?  What would McPhee notice about that place that its residents might not?
+2.  The Perkiomen Creek flooded during Hurricane Ida in 2021, and people here still remember it.  Let's set an event like that beside the time scale McPhee describes.  Where in your own community can you read a long history in the land: in a road cut, a creek bed, or the stone of a building?  What would McPhee notice about that place that its residents might not?

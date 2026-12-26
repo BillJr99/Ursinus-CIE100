@@ -18,14 +18,14 @@ tags:
 
 ---
 
-Please read the questions below and answer them in a 1-2 paragraph analytic response.  State what you think, support it with at least one quote from the text, and then take up a counterargument or an alternative viewpoint and discuss it briefly.  Support that side with a quote as well, either one that illustrates the alternative or one that pushes back against it.  Submit your response through Canvas by the due date on the syllabus.
+Please read the questions below and answer them in a 1-2 paragraph analytic response.  Tell me what you think, and support it with at least one quote from the text.  Then, take up a counterargument or an alternative viewpoint, and discuss it briefly.  Please support that side with a quote as well: either one that illustrates the alternative, or one that pushes back against it.  Submit your response through Canvas by the due date on the syllabus.
 
-The analytic response is the default for this reading.  If another of the five genres fits better (analytic, letter, dialogue, marginalia+aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)), use it, as long as you still include a quote and a counterargument.
+I suggest an analytic response for this reading.  If another of the five genres fits better (analytic, letter, dialogue, marginalia+aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)), please use it, as long as you still include a quote and a counterargument.
 
-Coates reads best aloud.  If the prose is fighting you, [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts) explains why and what to do about it.
+Try reading Coates aloud, because that is how he reads best.  If you find the prose difficult, [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts) explains why and what you can do about it.
 
 ## Writing Prompt
 
-1.  Coates writes to his son about the vulnerability of the body, insisting that racism is not an abstraction but something visited upon bodies.  Choose a passage where the body itself carries the argument, and discuss how this embodiment changes the way we talk about justice compared to more abstract treatments.
+1.  Coates writes to his son about the vulnerability of the body.  To him, racism is not an abstraction: it is something visited upon bodies.  Choose a passage where the body itself carries the argument.  How does this embodiment change the way we talk about justice, compared to more abstract treatments?
 
-2.  Coates describes the Dream as a kind of sleep, comfortable and costly.  What dream, in your own life, community, or country, might Coates challenge you to wake from?  You may mark any portion of this response as private to the instructor if you prefer not to discuss it in class; I care more about your thinking than about what you disclose.
+2.  Coates describes the Dream as a kind of sleep, comfortable and costly.  What dream might he challenge you to wake from in your own life, community, or country?  If you would rather not discuss part of your response in class, you may mark that portion as private to the instructor.  I care more about your thinking than about what you disclose.

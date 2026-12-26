@@ -10,7 +10,7 @@ info:
   purpose: "To synthesize science, scripture, journalism, philosophy, and fiction into one argument about humanity's place in nature and technology's place in human life."
   tilt:
     task: "Write a 1500-1800 word MLA essay advancing an arguable thesis that engages at least two texts from the second half of the semester, built through the draft-and-revision process."
-    criteria: "I assess your thesis, how you develop the argument, how you synthesize across texts, your organization, and your citations.  The revision itself carries real weight; the rubric below has the full breakdown."
+    criteria: "I'll look at your thesis, how you develop the argument, how you synthesize across texts, your organization, and your citations.  I'll also look closely at your revision, and the rubric below has the full breakdown."
   submission: "Please submit a word processed or PDF document through Canvas by the due date on the syllabus."
   goals:
     - To formulate a clear, arguable thesis statement about humanity's place in nature and technology's place in human life
@@ -64,28 +64,28 @@ tags:
 
 ---
 
-In this final essay of 1500 to 1800 words, please construct an argument that synthesizes texts from the second half of our semester.  You have Genesis, chapters 1-22 (Alter translation), the assigned CIE Reader selections by Darwin, McPhee (*Basin and Range*), Deloria (*God Is Red*), and McLuhan, and Forster's *The Machine Stops* to work with.  Use the assigned texts and excerpts listed on the syllabus.  The essay takes up the third and fourth core questions of the course, how can we understand the world and what will I do, by asking how we should understand humanity's place in nature and technology's place in human life.
+In this final essay of 1500 to 1800 words, I'd like you to build an argument that brings together texts from the second half of our semester.  You have Genesis, chapters 1-22 (Alter translation), the assigned CIE Reader selections by Darwin, McPhee (*Basin and Range*), Deloria (*God Is Red*), and McLuhan, and Forster's *The Machine Stops* to work with.  Please use the assigned texts and excerpts listed on the syllabus.  We'll take up the third and fourth core questions of the course, how can we understand the world and what will I do, by asking how we should understand humanity's place in nature and technology's place in human life.
 
 ## Prompt
 
-Choose **one** of the following options.  Whichever option you choose, your essay must engage at least two texts from this unit, advance a specific, arguable thesis, and support it with carefully selected quotations cited in MLA format.
+Please choose **one** of the following options.  Whichever option you choose, your essay must engage at least two texts from this unit, make a specific, arguable claim (your thesis), and support it with carefully selected quotations cited in MLA format.
 
-1.  Genesis, Darwin, and Deloria give us three very different ways of understanding the natural world.  Genesis describes creation and humanity's relation to it, Darwin explains natural selection, and Deloria argues for the sacredness of place.  Construct an argument about how we ought to understand our place in the natural world, and take at least two of these accounts seriously instead of dismissing either one.
+1.  Genesis, Darwin, and Deloria give us three very different ways of understanding the natural world.  Genesis describes creation and humanity's relation to it, Darwin explains natural selection, and Deloria argues for the sacredness of place.  How should we understand our own place in the natural world?  Make an argument that takes at least two of these accounts seriously, without dismissing either one.
 
-2.  McPhee sets human ambition against the deep time in which mountains rise and wear away, and Forster imagines a civilization that has surrendered entirely to its own Machine.  Construct an argument about the limits we should accept on technological mastery.  Where does the effort to master nature, or the handing over of life to machines, cross from prudence into hubris, and how would we know?
+2.  McPhee sets human ambition against the deep time in which mountains rise and wear away, and Forster imagines a civilization that has surrendered entirely to its own Machine.  What limits should we accept on technological mastery?  Make an argument about where the effort to master nature, or the handing over of life to machines, crosses from prudence into hubris.  How would we know?
 
-3.  McLuhan claims that media reshape us regardless of their content, and Forster imagines a civilization whose lives are mediated by its Machine.  Construct an argument about what your generation should do about its Machine, grounded in both texts and in at least one earlier text from the semester (for example, Plato's Allegory of the Cave or Coates' *Between the World and Me*) that gives your argument historical depth.
+3.  McLuhan claims that media reshape us regardless of their content, and Forster imagines a civilization whose lives are mediated by its Machine.  What should your generation do about its Machine?  Make an argument grounded in both texts, and in at least one earlier text from the semester (for example, Plato's Allegory of the Cave or Coates' *Between the World and Me*) that gives your argument historical depth.
 
 ## Scaffolded Deliverables
 
-You will build this essay in two stages, and those stages together make up the 100 points.  The complete first draft is worth 40 points and the revised final draft is worth 60.  **No Writing Fellow conference is required for this essay.**  You are welcome to book one, and it will help, but unlike Essays 1 and 2 it is not part of this essay's grade.  Your final draft should still respond substantively to your own rereading and to the Forster discussion.  Cosmetic edits don't count as revision.
+You'll build this essay in two stages, which together make up the 100 points.  The complete first draft is worth 40 points, and the revised final draft is worth 60.  **No Writing Fellow conference is required for this essay.**  You are welcome to book one, and it will help, but unlike Essays 1 and 2, it is not part of this essay's grade.  Your final draft should still respond substantively to your own rereading and to our Forster discussion, and cosmetic edits don't count as revision.
 
-Unlike Essays 1 and 2, this essay has **no separate outline deliverable**.  You go from the assignment sheet straight to a full draft.  By this point in the semester you've done the thesis-and-outline work twice, and the harder problem here is synthesis across texts rather than getting started.  The Thesis Workshop and the Evidence Workshop are where you do that thinking, and neither one is submitted as part of this essay's grade.
+This essay also has **no separate outline deliverable**, so you'll go straight from the assignment sheet to a full draft.  You've done the thesis-and-outline work twice by now, and the harder problem here is bringing the texts together.  You'll do that thinking in the Thesis Workshop and the Evidence Workshop, and neither one is submitted as part of this essay's grade.
 
 1.  **First Draft.**  A complete draft of the full 1500 to 1800 words, and not a partial sketch.
-2.  **Final Draft.**  The revised essay, accompanied by a brief (one paragraph) revision memo describing what you changed and why.
+2.  **Final Draft.**  Your revised essay, along with a brief (one paragraph) revision memo telling me what you changed and why.
 
-**A note on reading ahead.**  Option 2 pairs McPhee with Forster; option 3 pairs McLuhan with Forster and also requires at least one earlier text.  The schedule assigns McLuhan and Forster as read-ahead texts so that every text named in your chosen prompt can be read before you draft.  Please check the schedule for when each reading and discussion falls.  Draft from the text instead of waiting on class discussion, and then let the discussion sharpen your argument when you revise.  That is why the revision carries 60 of this assignment's 100 points.
+**A note on reading ahead.**  Option 2 pairs McPhee with Forster.  Option 3 pairs McLuhan with Forster, and it also requires at least one earlier text.  McLuhan and Forster are on the schedule as read-ahead texts, so that you can read every text named in your chosen prompt before you draft.  Please check the schedule for when each reading and discussion falls.  Draft from the text instead of waiting for our class discussion, and then let the discussion sharpen your argument when you revise.  That is why the revision carries 60 of this assignment's 100 points.
 
 ## Academic Honesty
 
