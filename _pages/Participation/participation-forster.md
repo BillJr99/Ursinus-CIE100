@@ -24,6 +24,8 @@ I suggest a letter for Question 1, but you may use any of the other four genres 
 
 If you want help with the reading itself, [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts) is the place to start.
 
+For our class discussion, bring a printed or digital copy of the [seven passages from *The Machine Stops*]({{ site.baseurl }}/Participation/ForsterAnchors).
+
 ## Writing Prompt
 
 1.  Forster published this story in 1909, and yet it anticipates video calls, content feeds, and lives mediated entirely by machines.  Which of his predictions unsettles you most, and why?  Please quote the passage.  What has Vashti lost, and why doesn't she notice?
