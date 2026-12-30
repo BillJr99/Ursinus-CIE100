@@ -12,7 +12,7 @@ title: "CIE100"
 description: "Common Intellectual Experience"
 
 url                      : https://BillJr99.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "/Ursinus-CIE100-Fall2026" # the subpath of your site, e.g. "/blog"
+baseurl                  : "/Ursinus-CIE100" # the subpath of your site, e.g. "/blog"
 
 # Reading Files
 include:
@@ -33,7 +33,7 @@ include:
 #   {{ site.lia_viewer_url }}{{ site.raw_pages_url }}Activities/liascript-example.md
 #
 # These two lines and baseurl above are the only places a semester may appear.
-raw_pages_url            : "https://raw.githubusercontent.com/BillJr99/Ursinus-CIE100-Fall2026/gh-pages/_pages/"
+raw_pages_url            : "https://raw.githubusercontent.com/BillJr99/Ursinus-CIE100/gh-pages/_pages/"
 lia_viewer_url           : "https://www.billmongan.com/LiaScript/?"
 
 
