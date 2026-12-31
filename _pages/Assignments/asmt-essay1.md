@@ -18,6 +18,30 @@ info:
     - To engage substantively with the drafting and revision process
     - To explore the question of what a real education and real unlearning require
 
+  first_draft:
+    description: "Your first draft is scored on whether it is complete, not on how polished it is.  Each row is scored 1, 2 or 3, and every row counts the same."
+    rubric:
+      - description: "A complete draft"
+        one: "Incomplete: a partial sketch, an outline, or well short of the assigned length."
+        two: "Nearly complete: most of the essay is there, but a section is missing or the draft is short."
+        three: "Complete: a full draft of 1200 to 1500 words, with an introduction, body paragraphs, and a conclusion."
+      - description: "A working thesis"
+        one: "No thesis yet, or a topic statement rather than a claim."
+        two: "A thesis is present but broad, or not yet arguable."
+        three: "A specific, arguable thesis that the draft tries to defend."
+      - description: "Evidence and analysis"
+        one: "Few or no quotations, or quotations dropped in with no comment."
+        two: "Quotations are present and mostly followed by comment, but some only restate the point."
+        three: "Quotations are well chosen, framed, and followed by analysis that does work the quotation cannot do alone."
+      - description: "Paragraphs that build"
+        one: "The paragraphs summarize the texts one after another, like a book report."
+        two: "Some paragraphs develop an idea, but others stay at summary."
+        three: "Each body paragraph develops the writer's own idea in support of the thesis and uses the texts as evidence, moving from summary toward synthesis."
+      - description: "MLA format and double spacing"
+        one: "Citations are missing or inconsistent, and the draft is not double spaced."
+        two: "MLA citations are mostly correct, but there are slips or the spacing is inconsistent."
+        three: "MLA in-text citations and the Works Cited are correct, quotations are integrated, and the draft is double spaced."
+
   rubric:
     - weight: 20
       description: "Thesis: An Arguable Claim About the Text"
@@ -38,17 +62,17 @@ info:
       progressing: "You consistently turn observations into interpretation, and you usually state the warrant (why this passage supports this claim) instead of assuming it.  Some paragraphs still stop one step short."
       proficient: "Each paragraph moves from something specific on the page to something your reader could not have seen without you, and states the warrant connecting the two.  Where a passage admits an alternative reading, the essay acknowledges it instead of pretending the passage can only mean one thing."
     - weight: 10
-      description: "Structure and Movement"
-      preemerging: "Paragraphs appear in no discernible order; the essay could be rearranged without loss."
-      beginning: "The essay has an order but the reader has to reconstruct it. Paragraphs cover more than one idea, or transitions announce topic changes without connecting them."
-      progressing: "Each paragraph does one job, and the transitions connect ideas instead of just marking a change of subject.  The overall arc is clear, if occasionally repetitive."
-      proficient: "The paragraphs are ordered so that each one earns the next, the essay builds toward its claim instead of piling up material, and the conclusion says something the introduction could not have said."
+      description: "Structure and Paragraph Movement"
+      preemerging: "Paragraphs appear in no discernible order, or the essay is a book report: each paragraph summarizes a text and nothing follows from it."
+      beginning: "There is an order, but the reader has to reconstruct it.  Paragraphs cover more than one idea, or the body stays at summary."
+      progressing: "Each paragraph does one job and develops the writer's own idea with evidence, and the transitions connect ideas instead of just marking a change of subject.  The essay moves from summary toward synthesis."
+      proficient: "Each body paragraph develops the writer's own idea in support of the thesis and uses the texts as evidence, the paragraphs are ordered so that each one earns the next, and the essay builds from summary to synthesis across the texts, with a conclusion that says something the introduction could not have said."
     - weight: 10
-      description: "MLA Citation and Quotation Mechanics"
-      preemerging: "Citations are absent, or quoted material is not marked as quoted."
-      beginning: "Citations are present but inconsistent in format, or page and line references are missing."
-      progressing: "MLA in-text citations and the Works Cited are correct apart from minor slips, and quotations fit grammatically into your own sentences."
-      proficient: "MLA format is correct throughout, quotations are integrated so the sentence reads naturally with the quoted words in it, and alterations and ellipses are marked honestly."
+      description: "MLA Format, Double Spacing, and Quotation Mechanics"
+      preemerging: "Citations are absent, or quoted material is not marked as quoted.  The draft is not double spaced."
+      beginning: "Citations are present but inconsistent in format, or page and line references are missing.  The spacing is inconsistent or missing."
+      progressing: "MLA in-text citations and the Works Cited are correct apart from minor slips, quotations fit grammatically into your own sentences, and the draft is double spaced."
+      proficient: "MLA format is correct throughout, quotations are integrated so the sentence reads naturally with the quoted words in it, alterations and ellipses are marked honestly, and the draft is double spaced throughout."
     - weight: 10
       description: "Writing Fellow Conference and Response"
       preemerging: "No conference took place."
@@ -56,11 +80,11 @@ info:
       progressing: "The conference took place and the revision memo describes what was discussed, but the final draft changes little in response to it."
       proficient: "You met in person with our Writing Fellow between the first and final drafts, and the final draft visibly responds to that conversation, with a change you can point to and name in your revision memo."
     - weight: 15
-      description: "Revision (Substantive Change Between Drafts)"
+      description: "Revision (Substantive Change from the First Draft)"
       preemerging: "The final draft is the first draft with the typos corrected.  There is no revision memo, or the memo describes edits where it should describe changes."
-      beginning: "There are sentence-level changes, but the argument, the evidence, and the structure are still the ones the first draft had.  You acknowledge the Writing Fellow feedback without acting on it."
-      progressing: "The final draft changes something that matters, whether that is a claim sharpened, a paragraph resequenced, or weak evidence replaced, and the revision memo explains what you changed and why.  At least one change responds to the Writing Fellow conference."
-      proficient: "The revision reconsiders the essay instead of repairing it.  Perhaps the thesis is different because drafting taught you something, or you cut evidence that did not survive scrutiny.  The revision memo names the specific feedback and the specific change, and it can say what the essay now argues that the draft could not."
+      beginning: "There are sentence-level changes, but the argument, the evidence, and the structure are still the ones the first draft had.  The memo lists changes without reflecting on them, and you acknowledge the Writing Fellow feedback without acting on it."
+      progressing: "The final draft changes something that matters, whether that is a claim sharpened, a paragraph resequenced, or weak evidence replaced, and the revision memo explains what you changed and why, with a short reflection on how those changes changed the argument.  At least one change responds to the Writing Fellow conference."
+      proficient: "The revision reconsiders the essay instead of repairing it.  Perhaps the thesis is different because drafting taught you something, or you cut evidence that did not survive scrutiny.  The revision memo names the specific feedback and the specific change, reflects on what the essay now argues that the draft could not, and says what the process taught you."
   readings:
     - rlink: "https://www.ursinus.edu/offices/center-for-writing-and-speaking/resources-for-students-/"
       rtitle: "Writing Resources for Students"
@@ -91,6 +115,17 @@ Between your first and final drafts, please meet **in person** with our Writing 
 1.  **Thesis Statement, Quote List, and Rough Outline.**  A one to two sentence working thesis, a list of four to six quotations (with page numbers) that you expect to use as evidence, and a paragraph-level outline.
 2.  **First Draft.**  A complete draft of the full 1200 to 1500 words, and not a partial sketch.  The more complete your draft is, the more you'll get out of your Writing Fellow conference.
 3.  **Final Draft.**  Your revised essay, along with a brief (one paragraph) revision memo telling me what you changed and why.
+
+### The First Draft: What Complete Means
+
+Your first draft is scored on whether it is complete, not on how good it is.  A complete draft is ready for feedback; an incomplete one is not.  A draft is complete when it:
+
+-   is a full draft of 1200 to 1500 words, not a partial sketch or an outline;
+-   has an introduction with a working thesis, body paragraphs, and a conclusion;
+-   uses quotations from the text or texts, introduced and followed by your own comment;
+-   is formatted in MLA style and double spaced.
+
+A draft is incomplete when it is short, missing a section, or still an outline.  The first-draft rubric below scores each of these.
 
 ## Academic Honesty
 
