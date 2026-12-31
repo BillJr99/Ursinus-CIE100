@@ -213,7 +213,8 @@ schedule:
       - dtitle: "Informal Writing: Allegory Discussion Board Due"
         dlink: "Participation/Allegory"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-allegory.md"
     readings:
       - rtitle: "Adichie, Dear Ijeawele, pp. 1-36"
         rlink: false
@@ -226,7 +227,8 @@ schedule:
       - dtitle: "Informal Writing: Dear Ijeawele Discussion Board Due"
         dlink: "Participation/Adichie"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-adichie.md"
       - dtitle: "Participation: Thesis Workshop Handed Out"
         dlink: "Participation/ThesisWorkshop"
         points: 10
@@ -285,7 +287,8 @@ schedule:
       - dtitle: "Informal Writing: Sappho Discussion Board Due"
         dlink: "Participation/Sappho"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-sappho.md"
       - dtitle: "Participation: Evidence Workshop (Paper 1) Handed Out"
         dlink: "Participation/EvidenceWorkshop"
         points: 10
@@ -339,7 +342,8 @@ schedule:
       - dtitle: "Informal Writing: Islamic Poetry Discussion Board Due"
         dlink: "Participation/IslamicMysticPoetry"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-islamicmysticpoetry.md"
       - dtitle: "Essay 1: Final Draft Handed Out"
         dlink: "Assignments/Essay1"
         points: 60
@@ -366,7 +370,8 @@ schedule:
       - dtitle: "Informal Writing: Euthyphro Discussion Board Due"
         dlink: "Participation/Euthyphro"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-euthyphro.md"
     readings:
       - rtitle: "Writing Center: Resources for Students"
         rlink: "https://www.ursinus.edu/offices/center-for-writing-and-speaking/resources-for-students-/"
@@ -392,7 +397,8 @@ schedule:
       - dtitle: "Informal Writing: Between the World and Me Discussion Board Due"
         dlink: "Participation/Coates"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-coates.md"
       - dtitle: "Essay 1: Final Draft Due"
         dlink: "Assignments/Essay1"
         points: 60
@@ -472,7 +478,8 @@ schedule:
       - dtitle: "Informal Writing: Genesis Discussion Board Due"
         dlink: "Participation/Genesis"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-genesis.md"
       - dtitle: "Essay 2: First Draft Due"
         dlink: "Assignments/Essay2"
         points: 30
@@ -508,7 +515,8 @@ schedule:
       - dtitle: "Informal Writing: Darwin Discussion Board Due"
         dlink: "Participation/Darwin"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-darwin.md"
       - dtitle: "Informal Writing: McPhee Discussion Board Handed Out"
         dlink: "Participation/McPhee"
         points: 10
@@ -523,7 +531,8 @@ schedule:
       - dtitle: "Informal Writing: McPhee Discussion Board Due"
         dlink: "Participation/McPhee"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-mcphee.md"
       - dtitle: "Informal Writing: Draft Four A's (Paper 2) Due"
         dlink: "Participation/DraftFourAs"
         points: 10
@@ -544,7 +553,8 @@ schedule:
       - dtitle: "Informal Writing: Deloria Discussion Board Due"
         dlink: "Participation/Deloria"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-deloria.md"
       - dtitle: "Essay 3 Handed Out"
         dlink: "Assignments/Essay3"
         points: 100
@@ -585,7 +595,8 @@ schedule:
       - dtitle: "Informal Writing: McLuhan Discussion Board Due"
         dlink: "Participation/McLuhan"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-mcluhan.md"
       - dtitle: "Participation: Thesis Workshop (Paper 3) Due"
         dlink: "Participation/ThesisWorkshop"
         points: 10
@@ -638,7 +649,8 @@ schedule:
       - dtitle: "Informal Writing: Machine Stops Discussion Board Due"
         dlink: "Participation/Forster"
         points: 10
-        submission_types: "written"
+        discussionboard: true
+        discussionpath: "_pages/Participation/participation-forster.md"
       - dtitle: "Essay 3: Final Draft Due"
         dlink: "Assignments/Essay3"
         points: 60
