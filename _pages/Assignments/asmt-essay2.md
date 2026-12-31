@@ -19,7 +19,7 @@ info:
     - To engage substantively with the drafting and revision process
 
   first_draft:
-    description: "Your first draft is scored on whether it is complete, not on how polished it is.  Each row is scored 1, 2 or 3, and every row counts the same."
+    description: "Your first draft is worth 30 of this assignment's 100 points.  It is scored on whether it is complete, not on how polished it is.  Each row below is scored 1, 2 or 3, and every row counts the same."
     rubric:
       - description: "A complete draft"
         one: "Incomplete: a partial sketch, an outline, or well short of the assigned length."
