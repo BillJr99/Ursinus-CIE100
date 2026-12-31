@@ -1,14 +1,14 @@
 ---
 layout: assignment
 permalink: Participation/Deloria
-title: "CIE100: Common Intellectual Experience - Deloria Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Deloria Discussion Board"
 
 
 info:
   purpose: "Annotate specific passages so you can trace how your response to Deloria develops."
   coursenum: CIE100
   points: 10
-  submission: "Please submit a word processed or PDF document."
+  submission: "Post your response once on the class discussion board for this reading. Choose examples you are comfortable sharing with classmates."
   goals:
     - To reflect upon the course texts in preparation for thoughtful discussion
     - To organize thoughts into a concise and cohesive response to a targeted question

@@ -1,14 +1,14 @@
 ---
 layout: assignment
 permalink: Participation/Coates
-title: "CIE100: Common Intellectual Experience - Between the World and Me Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Between the World and Me Discussion Board"
 
 
 info:
   purpose: "Use a passage from Coates to support an interpretation you can discuss in class."
   coursenum: CIE100
   points: 10
-  submission: "Please submit a word processed or PDF document."
+  submission: "Post your response once on the class discussion board for this reading. Choose examples you are comfortable sharing with classmates."
   goals:
     - To reflect upon the course texts in preparation for thoughtful discussion
     - To organize thoughts into a concise and cohesive response to a targeted question

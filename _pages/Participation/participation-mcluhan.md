@@ -1,14 +1,14 @@
 ---
 layout: assignment
 permalink: Participation/McLuhan
-title: "CIE100: Common Intellectual Experience - McLuhan Writing Prompt"
+title: "CIE100: Common Intellectual Experience - McLuhan Discussion Board"
 
 
 info:
   purpose: "Test how much of an argument you can convey in an aphorism."
   coursenum: CIE100
   points: 10
-  submission: "Please submit a word processed or PDF document."
+  submission: "Post your response once on the class discussion board for this reading. Choose examples you are comfortable sharing with classmates."
   goals:
     - To reflect upon the course texts in preparation for thoughtful discussion
     - To organize thoughts into a concise and cohesive response to a targeted question

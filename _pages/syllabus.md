@@ -186,7 +186,7 @@ schedule:
     date: "0"
     title: "Plato, Allegory of the Cave: Close Reading"
     deliverables:
-      - dtitle: "Informal Writing: Allegory Prompt Handed Out"
+      - dtitle: "Informal Writing: Allegory Discussion Board Handed Out"
         dlink: "Participation/Allegory"
         points: 10
         submission_types: "written"
@@ -199,7 +199,7 @@ schedule:
     date: "1"
     title: "Adichie, Dear Ijeawele: Suggestions 1-7"
     deliverables:
-      - dtitle: "Informal Writing: Dear Ijeawele Prompt Handed Out"
+      - dtitle: "Informal Writing: Dear Ijeawele Discussion Board Handed Out"
         dlink: "Participation/Adichie"
         points: 10
         submission_types: "written"
@@ -210,7 +210,7 @@ schedule:
       - dtitle: "Informal Writing: Warmup Due"
         dlink: "Participation/Warmup"
         points: 10
-      - dtitle: "Informal Writing: Allegory Prompt Due"
+      - dtitle: "Informal Writing: Allegory Discussion Board Due"
         dlink: "Participation/Allegory"
         points: 10
         submission_types: "written"
@@ -223,7 +223,7 @@ schedule:
     date: "0"
     title: "Adichie, Dear Ijeawele: Suggestions 8-15"
     deliverables:
-      - dtitle: "Informal Writing: Dear Ijeawele Prompt Due"
+      - dtitle: "Informal Writing: Dear Ijeawele Discussion Board Due"
         dlink: "Participation/Adichie"
         points: 10
         submission_types: "written"
@@ -267,7 +267,7 @@ schedule:
     date: "0"
     title: "Katie Merz, Live the Questions: Visual Materials"
     deliverables:
-      - dtitle: "Informal Writing: Sappho Prompt Handed Out"
+      - dtitle: "Informal Writing: Sappho Discussion Board Handed Out"
         dlink: "Participation/Sappho"
         points: 10
         submission_types: "written"
@@ -282,7 +282,7 @@ schedule:
     date: "1"
     title: "Sappho: Fragments, Longing, and Survival"
     deliverables:
-      - dtitle: "Informal Writing: Sappho Prompt Due"
+      - dtitle: "Informal Writing: Sappho Discussion Board Due"
         dlink: "Participation/Sappho"
         points: 10
         submission_types: "written"
@@ -305,7 +305,7 @@ schedule:
         dlink: "Participation/EvidenceWorkshop"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: Islamic Poetry Prompt Handed Out"
+      - dtitle: "Informal Writing: Islamic Poetry Discussion Board Handed Out"
         dlink: "Participation/IslamicMysticPoetry"
         points: 10
         submission_types: "written"
@@ -336,7 +336,7 @@ schedule:
     date: "0"
     title: "Islamic Mystic Poetry, Continued: Translation"
     deliverables:
-      - dtitle: "Informal Writing: Islamic Poetry Prompt Due"
+      - dtitle: "Informal Writing: Islamic Poetry Discussion Board Due"
         dlink: "Participation/IslamicMysticPoetry"
         points: 10
         submission_types: "written"
@@ -352,7 +352,7 @@ schedule:
     date: "1"
     title: "Plato, Euthyphro: What Is Piety?"
     deliverables:
-      - dtitle: "Informal Writing: Euthyphro Prompt Handed Out"
+      - dtitle: "Informal Writing: Euthyphro Discussion Board Handed Out"
         dlink: "Participation/Euthyphro"
         points: 10
         submission_types: "written"
@@ -363,7 +363,7 @@ schedule:
     date: "0"
     title: "Revision Workshop: From First Draft to Final Draft"
     deliverables:
-      - dtitle: "Informal Writing: Euthyphro Prompt Due"
+      - dtitle: "Informal Writing: Euthyphro Discussion Board Due"
         dlink: "Participation/Euthyphro"
         points: 10
         submission_types: "written"
@@ -378,7 +378,7 @@ schedule:
         dlink: "Participation/DraftFourAs"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: Between the World and Me Prompt Handed Out"
+      - dtitle: "Informal Writing: Between the World and Me Discussion Board Handed Out"
         dlink: "Participation/Coates"
         points: 10
         submission_types: "written"
@@ -389,7 +389,7 @@ schedule:
     date: "0"
     title: "Coates, Between the World and Me, Part I"
     deliverables:
-      - dtitle: "Informal Writing: Between the World and Me Prompt Due"
+      - dtitle: "Informal Writing: Between the World and Me Discussion Board Due"
         dlink: "Participation/Coates"
         points: 10
         submission_types: "written"
@@ -454,7 +454,7 @@ schedule:
         dlink: "Participation/Counterargument"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: Genesis Prompt Handed Out"
+      - dtitle: "Informal Writing: Genesis Discussion Board Handed Out"
         dlink: "Participation/Genesis"
         points: 10
         submission_types: "written"
@@ -469,7 +469,7 @@ schedule:
     date: "0"
     title: "Genesis 1-11: Creation, Naming, and Babel"
     deliverables:
-      - dtitle: "Informal Writing: Genesis Prompt Due"
+      - dtitle: "Informal Writing: Genesis Discussion Board Due"
         dlink: "Participation/Genesis"
         points: 10
         submission_types: "written"
@@ -489,7 +489,7 @@ schedule:
     date: "1"
     title: "Genesis 12-22 and Revision Workshop"
     deliverables:
-      - dtitle: "Informal Writing: Darwin Prompt Handed Out"
+      - dtitle: "Informal Writing: Darwin Discussion Board Handed Out"
         dlink: "Participation/Darwin"
         points: 10
         submission_types: "written"
@@ -505,11 +505,11 @@ schedule:
     date: "0"
     title: "Darwin: Descent with Modification"
     deliverables:
-      - dtitle: "Informal Writing: Darwin Prompt Due"
+      - dtitle: "Informal Writing: Darwin Discussion Board Due"
         dlink: "Participation/Darwin"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: McPhee Prompt Handed Out"
+      - dtitle: "Informal Writing: McPhee Discussion Board Handed Out"
         dlink: "Participation/McPhee"
         points: 10
         submission_types: "written"
@@ -520,7 +520,7 @@ schedule:
     date: "1"
     title: "McPhee: Basin and Range and Deep Time"
     deliverables:
-      - dtitle: "Informal Writing: McPhee Prompt Due"
+      - dtitle: "Informal Writing: McPhee Discussion Board Due"
         dlink: "Participation/McPhee"
         points: 10
         submission_types: "written"
@@ -528,7 +528,7 @@ schedule:
         dlink: "Participation/DraftFourAs"
         points: 10
         submission_types: "written"
-      - dtitle: "Informal Writing: Deloria Prompt Handed Out"
+      - dtitle: "Informal Writing: Deloria Discussion Board Handed Out"
         dlink: "Participation/Deloria"
         points: 10
         submission_types: "written"
@@ -541,7 +541,7 @@ schedule:
     date: "0"
     title: "Deloria: God Is Red and Essay 3 Workshop"
     deliverables:
-      - dtitle: "Informal Writing: Deloria Prompt Due"
+      - dtitle: "Informal Writing: Deloria Discussion Board Due"
         dlink: "Participation/Deloria"
         points: 10
         submission_types: "written"
@@ -559,7 +559,7 @@ schedule:
     date: "1"
     title: "CIE Common Event: Berman Museum Tour"
     deliverables:
-      - dtitle: "Informal Writing: McLuhan Prompt Handed Out"
+      - dtitle: "Informal Writing: McLuhan Discussion Board Handed Out"
         dlink: "Participation/McLuhan"
         points: 10
         submission_types: "written"
@@ -582,7 +582,7 @@ schedule:
     date: "0"
     title: "McLuhan: The Medium Is the Message"
     deliverables:
-      - dtitle: "Informal Writing: McLuhan Prompt Due"
+      - dtitle: "Informal Writing: McLuhan Discussion Board Due"
         dlink: "Participation/McLuhan"
         points: 10
         submission_types: "written"
@@ -601,7 +601,7 @@ schedule:
     date: "0"
     title: "McLuhan, Continued: Media as Environments"
     deliverables:
-      - dtitle: "Informal Writing: Machine Stops Prompt Handed Out"
+      - dtitle: "Informal Writing: Machine Stops Discussion Board Handed Out"
         dlink: "Participation/Forster"
         points: 10
         submission_types: "written"
@@ -635,7 +635,7 @@ schedule:
     date: "0"
     title: "Forster and Final Revision Workshop"
     deliverables:
-      - dtitle: "Informal Writing: Machine Stops Prompt Due"
+      - dtitle: "Informal Writing: Machine Stops Discussion Board Due"
         dlink: "Participation/Forster"
         points: 10
         submission_types: "written"
@@ -809,7 +809,9 @@ A quiet day is not a penalty.  It is a half-point you did not earn, and I would 
 
 ##### Informal Writing (5 points)
 
-Informal writing includes the pre-class writing prompts posted on the schedule, in-class writing, and a semester-long commonplace book in which you collect quotations from our readings alongside your reactions, questions, and sightings of these texts "in the wild" (in memes, lyrics, advertisements, and the news).  The commonplace book may be kept in a notebook or digitally and will be reviewed informally at midterm and at the end of the semester.
+For each of the twelve discussion boards on the schedule, post one response to the linked question. Support your claim with a passage or detail from the reading. We will use your post again if we return to that reading. You earn credit for addressing the question with evidence. No separate upload is due.
+
+Informal writing includes these posts, in-class writing, and a semester-long commonplace book in which you collect quotations from our readings alongside your reactions, questions, and sightings of these texts "in the wild" (in memes, lyrics, advertisements, and the news).  The commonplace book may be kept in a notebook or digitally and will be reviewed informally at midterm and at the end of the semester.
 
 ##### On-Time Submissions (5 points)
 

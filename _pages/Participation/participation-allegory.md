@@ -1,14 +1,14 @@
 ---
 layout: assignment
 permalink: Participation/Allegory
-title: "CIE100: Common Intellectual Experience - Allegory of the Cave Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Allegory of the Cave Discussion Board"
 
 
 info:
   coursenum: CIE100
   points: 10
   purpose: "To come to our first discussion with something to say: one claim about Plato's cave, backed by one well-chosen quote, and one example from your own life."
-  submission: "Please submit a word processed or PDF document."
+  submission: "Post your response once on the class discussion board for this reading. Choose examples you are comfortable sharing with classmates."
   goals:
     - To reflect upon the course texts in preparation for thoughtful discussion
     - To organize thoughts into a concise and cohesive response to a targeted question
@@ -69,11 +69,11 @@ info:
       progressing: "Each question has its own paragraph, but the claim does not come first."
       proficient: "The claim comes first, then your answer to Question 1, then Question 2, with your quote placed where it supports a point."
     - weight: 5
-      description: "Properly named"
-      preemerging: "The file name gives no clue what it holds, such as Document1.docx."
-      beginning: "The file name gives your name or the prompt, but not both."
-      progressing: "The file name gives your name and the prompt, but it does not follow the convention you use for your other CIE files."
-      proficient: "The file name says whose response it is and which prompt it answers (for example, Lastname-Allegory.pdf), and it follows the same convention you use for all your CIE files."
+      description: "A descriptive title"
+      preemerging: "The post has no title."
+      beginning: "The title gives only the assignment name."
+      progressing: "The title names the reading but leaves the topic unclear."
+      proficient: "The title identifies the symbol or example the post discusses."
 
 tags:
   - writingprompt
@@ -105,16 +105,15 @@ I suggest an analytic response here, but you may use any of the five response ge
 
 ## What to Turn In
 
-Upload one word processed or PDF file to Canvas by the due date on the syllabus:
+Post your response on the class discussion board by the due date on the syllabus.
 
-- Give the file a name that says whose response it is and which prompt it answers, such as `Lastname-Allegory.pdf`. Any reasonable convention is fine, as long as you use the same one for all your CIE files.
-- Put your name at the top.
+- Start with a title that identifies the symbol or example you discuss.
 - Give the page or line for every quote.
 - End with one line on what AI tools you used and how, or say that you used none.
 
 ## How It Is Graded
 
-The rubric at the bottom of this page lists everything I look for: a claim, a quote that matters, an answer to each question, and a single, clearly named file turned in on time. If your response matches the Proficient column in every row, you'll earn full credit.
+The rubric at the bottom of this page lists everything I look for: a claim, a quote that matters, an answer to each question, and one clearly titled post turned in on time. If your response matches the Proficient column in every row, you'll earn full credit.
 
 ## Self-Check
 
@@ -124,4 +123,4 @@ Before you submit, check that:
 - You answered both questions.
 - At least one quote has its page or line, and a sentence after it says why those words matter.
 - You named one concrete example from your own feed.
-- The file name says whose response it is and which prompt it answers, in the same form as your other CIE files.
+- Your title names the symbol or example you discuss.
