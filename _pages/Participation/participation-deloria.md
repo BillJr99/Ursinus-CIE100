@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Deloria Writing Prompt"
 
 
 info:
+  purpose: "Annotate specific passages so you can trace how your response to Deloria develops."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

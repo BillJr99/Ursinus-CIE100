@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Euthyphro Writing Prompt"
 
 
 info:
+  purpose: "Try a definition in dialogue and see how it holds up under questioning."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

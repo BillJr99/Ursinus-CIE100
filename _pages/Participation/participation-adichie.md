@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Dear Ijeawele Writing Prompt"
 
 
 info:
+  purpose: "Write back to Adichie to explain where her advice agrees or conflicts with your experience."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

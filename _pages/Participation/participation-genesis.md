@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Genesis Writing Prompt"
 
 
 info:
+  purpose: "Explore competing readings of Genesis through a dialogue."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

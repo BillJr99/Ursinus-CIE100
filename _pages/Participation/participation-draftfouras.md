@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Draft Reflection: Four A's on Y
 
 
 info:
+  purpose: "Read your draft as a critic and identify a change that would strengthen your argument."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document through Canvas after your Writing Fellow conference and by the due date on the syllabus."

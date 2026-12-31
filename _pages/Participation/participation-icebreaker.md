@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Ice Breaker Reflection Writing 
 
 
 info:
+  purpose: "Introduce yourself to the seminar and reflect on what you bring to the discussion."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

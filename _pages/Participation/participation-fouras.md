@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Four A's Reading Response"
 
 
 info:
+  purpose: "Examine your assumptions and reactions before judging a text."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document through Canvas by the due date on the syllabus."

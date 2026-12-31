@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Counterargument and Concession"
 
 
 info:
+  purpose: "Test your thesis by giving the strongest objection a fair hearing."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document through Canvas by the due date on the syllabus."

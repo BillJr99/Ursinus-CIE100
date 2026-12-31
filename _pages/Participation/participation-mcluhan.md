@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - McLuhan Writing Prompt"
 
 
 info:
+  purpose: "Test how much of an argument you can convey in an aphorism."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

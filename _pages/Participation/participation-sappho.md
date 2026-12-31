@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Sappho Writing Prompt"
 
 
 info:
+  purpose: "Write to Sappho about a line or image that shaped your reading of a poem."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

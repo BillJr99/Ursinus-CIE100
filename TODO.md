@@ -16,6 +16,6 @@
 - [ ] Refine the writing prompts, course schedule, and essay prompts together. Make each prompt clear about what students should read, write, and submit; sequence the writing workshops and drafts so each step prepares students for the next. (added 2026-12-02)
 - [ ] Align writing prompts with planned class discussions. Ask students to bring a claim, a passage that supports it, and a question or counterargument they want the class to debate. (added 2026-12-02)
 
-- [ ] Assignments: add a first-draft due date before each final due date. Grade the first draft all-or-nothing on submission, with heavy written feedback. Grade the final draft partly on how well the student incorporated that feedback and reflected on it, including a short reflection on the changes.
+- [ ] Grade the first draft all-or-nothing on submission, with heavy written feedback. Grade the final draft partly on how well the student incorporated that feedback and reflected on it, including a short reflection on the changes.
 - [ ] Separate the first-draft rubric from the final-draft rubric. (added 2026-12-15)
 - [ ] Essay rubrics: check formatting, including double spacing. Leave the Writing Fellow and revision criteria out of the rough-draft rubric. Give both rubrics a paragraph criterion: each body paragraph develops the writer's own idea in support of the thesis and uses the texts as evidence. Pre-emerging is a "book report" paragraph organized around summarizing a text; Proficient synthesizes several texts in one paragraph to develop the writer's idea. (added 2026-12-15)

@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Between the World and Me Writin
 
 
 info:
+  purpose: "Use a passage from Coates to support an interpretation you can discuss in class."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

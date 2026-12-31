@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Forster Anchor Passages"
 
 
 info:
+  purpose: "Compare seven passages from The Machine Stops and bring evidence to the discussion."
   coursenum: CIE100
   submission: "Nothing to submit.  Bring this page (printed or open) to class on December 8."
   goals:
