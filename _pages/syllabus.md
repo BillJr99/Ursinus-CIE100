@@ -258,7 +258,6 @@ schedule:
       - dtitle: "Essay 1: First Draft Handed Out"
         dlink: "Assignments/Essay1"
         points: 30
-        rubricpath: "_pages/Assignments/asmt-essay1.md"
         submission_types: "written"
     readings:
       - rtitle: "Essay 1 Assignment Sheet and Sample Essays"
@@ -328,7 +327,6 @@ schedule:
       - dtitle: "Essay 1: First Draft Due"
         dlink: "Assignments/Essay1"
         points: 30
-        rubricpath: "_pages/Assignments/asmt-essay1.md"
         submission_types: "written"
     readings:
       - rtitle: "Islamic Mystic Poetry (CIE Reader)"
@@ -425,7 +423,6 @@ schedule:
       - dtitle: "Essay 2: First Draft Handed Out"
         dlink: "Assignments/Essay2"
         points: 30
-        rubricpath: "_pages/Assignments/asmt-essay2.md"
         submission_types: "written"
       - dtitle: "Participation: One-on-One Interview"
         dlink: "Assignments/Interview"
@@ -483,7 +480,6 @@ schedule:
       - dtitle: "Essay 2: First Draft Due"
         dlink: "Assignments/Essay2"
         points: 30
-        rubricpath: "_pages/Assignments/asmt-essay2.md"
         submission_types: "written"
       - dtitle: "Informal Writing: Draft Four A's (Paper 2) Handed Out"
         dlink: "Participation/DraftFourAs"
@@ -576,7 +572,6 @@ schedule:
       - dtitle: "Essay 3: First Draft Handed Out"
         dlink: "Assignments/Essay3"
         points: 40
-        rubricpath: "_pages/Assignments/asmt-essay3.md"
         submission_types: "written"
       - dtitle: "Essay 2: Final Draft Due"
         dlink: "Assignments/Essay2"
@@ -637,7 +632,6 @@ schedule:
       - dtitle: "Essay 3: First Draft Due"
         dlink: "Assignments/Essay3"
         points: 40
-        rubricpath: "_pages/Assignments/asmt-essay3.md"
         submission_types: "written"
     readings:
       - rtitle: "Forster, The Machine Stops (CIE Reader)"
