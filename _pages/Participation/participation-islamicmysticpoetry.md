@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Islamic Mystic Poetry Writing P
 
 
 info:
+  purpose: "Annotate particular lines to show where a poem changes your understanding or raises a question."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

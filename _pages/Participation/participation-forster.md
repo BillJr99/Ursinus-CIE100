@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - The Machine Stops Writing Promp
 
 
 info:
+  purpose: "Address Forster directly to explain how a detail of the story shaped your reading."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

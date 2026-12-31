@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - How to Read Hard Texts in CIE"
 
 
 info:
+  purpose: "Use several passes through a difficult text to move from initial questions to a closer reading."
   coursenum: CIE100
   submission: "Nothing to submit.  This is a reference page, so please come back to it whenever a reading resists you."
   goals:

@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Thesis Workshop"
 
 
 info:
+  purpose: "Try out a working thesis while there is still time to revise it."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document through Canvas by the due date on the syllabus."

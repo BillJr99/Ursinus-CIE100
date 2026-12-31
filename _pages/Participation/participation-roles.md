@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Rotating Discussion Roles"
 
 
 info:
+  purpose: "Use a discussion role to help classmates examine evidence and consider another perspective."
   coursenum: CIE100
   submission: "Nothing to submit.  This is a reference page for the rotating seminar roles."
   goals:

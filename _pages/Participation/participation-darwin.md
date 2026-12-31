@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Darwin Writing Prompt"
 
 
 info:
+  purpose: "Use dialogue to explore a question raised by Darwin and consider a different response."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

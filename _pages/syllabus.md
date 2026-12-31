@@ -4,13 +4,15 @@ permalink: /
 title: "CIE100: Common Intellectual Experience"
 
     
+tags: [syllabus, writing, discussion]
 info:
+  on_time_participation_points: 5
   course_number: CIE100
   course_sections: 
   - section: "J"
   course_title: "Common Intellectual Experience"
   credit_hours: "4 Semester Hours"
-  course_homepage: "https://www.billmongan.com/Ursinus-CIE100-Fall2026/"
+  course_homepage: "https://www.billmongan.com/Ursinus-CIE100/"
   ical: files/CIE100.ics
   designation: "CIE"
   course_prerequisites: "None"
@@ -128,17 +130,13 @@ goals:
 
 grade_breakdown:
 - category: "Essay 1"
-  weight: "15%"
+  weight: "20%"
 - category: "Essay 2"
   weight: "20%"
 - category: "Essay 3"
   weight: "20%"
-- category: "In-Class Participation"
-  weight: "25%"
-- category: "Informal Writing"
-  weight: "10%"
-- category: "On-Time Submissions"
-  weight: "10%"
+- category: "Participation"
+  weight: "40%"
 
 letter_grades:
 - letter: "A+"
@@ -707,7 +705,7 @@ In this course you should expect to encounter people of racial, ethnic, spiritua
 
 CIE is a four-credit course that meets for two and a half hours each week (Tuesday and Thursday, 75 minutes each).  The additional semester hour is accounted for by attendance at the required common events; the quantity of required reading, including reading prior to the start of the semester; and the focus on revision for each of the required papers.
 
-### **Demonstration of Learning Goals**
+### Demonstration of Learning Goals
 
 1.  Students will develop habits of self-reflection about what matters to them.  *They will demonstrate this by*:
     -   articulating their own stances and values on issues related to course discussion;
@@ -735,36 +733,36 @@ CIE is a four-credit course that meets for two and a half hours each week (Tuesd
     -   exploring the Core Curriculum questions in creative and meaningful ways; and
     -   taking part in a substantive drafting and revision process.
 
-### **Semester Reading List**
+### Semester Reading List
 
 Our conversation this semester moves from the ancient world to the doorstep of our own.  We will read Plato's Allegory of the Cave and Euthyphro, Adichie's *Dear Ijeawele*, the poetry of Sappho and of the Islamic mystics, Coates' *Between the World and Me*, Genesis in Robert Alter's translation, and selections from Darwin, McPhee, Deloria, McLuhan, and Forster.  The CIE Reader, available through eCampus along with the other texts, contains the selections not published as standalone books.  The college recognizes that temporary financial hardships can impact students' access to course materials; [BEAR2BEAR](https://www.ursinus.edu/offices/financial-aid-and-scholarships/bear2bear-student-emergency-fund/) funds can be used for textbooks.  Please contact the CIE Chair, Diane Skorina, at [dskorina@ursinus.edu](mailto:dskorina@ursinus.edu) if you need assistance.
 
-### **Schedule notes**
+### Schedule notes
 
 - Read Sappho poems 1-2, 4-5, 8-9, 12-15, 17, 20-21, 37-84, 87-88, and 97-100 in the Barnard translation.
 - The CIE Common Event is a docent-led tour. There is no regular class that day; we meet at the Berman Museum of Art.
 - Tuesday 12/8 follows a Thursday schedule.
 - The McLuhan and Forster reading includes The Machine Stops.
 
-### **Writing Fellow**
+### Writing Fellow
 
 Our section is fortunate to be paired with Writing Fellow Vienna Gurev ([vigurev@ursinus.edu](mailto:vigurev@ursinus.edu)), a trained peer writing tutor who will work with you across the drafting and revision process.  **For Essays 1 and 2 the conference is required and graded.**  You must meet with her in person between the first and final drafts, and one row of that essay's rubric rewards having met **and** a final draft that visibly responds to the conversation.  Attending without revising earns only partial credit on that row, and so does revising without attending.  Please sign up early, because Vienna sees the whole section within each window, and those windows are 19 days for Essay 1 and 21 days for Essay 2.  **Essay 3 has no required conference**; you are welcome to book one, but it is not part of that essay's grade.
 
-### **Attendance and Class Engagement**
+### Attendance and Class Engagement
 
 You may miss **four class meetings for any reason** without any penalty beyond the participation you can only earn by being in the room (see [In-Class Participation](#participation) below).  Please save these four for real illness and emergency.  **Excused absences do not count against this allowance:** a documented illness or family emergency, a religious observance arranged with me in advance, and college-sanctioned obligations such as athletics or an approved conference are excused.  Tell me as early as you can, in advance whenever the reason is foreseeable, so we can plan for what you will miss.
 
 Beyond four absences, each **unexcused** absence subtracts **10 of the 30 points** of your in-class participation grade (ten percentage points of your final course grade), and these subtractions accumulate: a fifth unexcused absence costs 10 points, a sixth costs 20 points, and a seventh removes the entire 30-point participation grade.  I would far rather help than deduct.  At five absences I will issue an academic early alert so your advisor knows what is going on, and I ask you to reach out so we can make a plan for how you will continue to succeed in the class.  At six I will issue another alert and ask you to meet with me, because more than six missed classes puts you at risk of failing the course; we will talk through the possibilities together.  If the college cancels class for weather or another closure, that does not count as an absence; but if campus is open and class is held, you must make a good effort to be present.  A lateness or an early departure counts as one-half of an absence for the purposes of this policy.
 
-### **Assessment**
+### Assessment
 
-#### Papers (55%)
+#### Papers (60%)
 
-Three formal essays anchor the semester, and you develop each one through a scaffolded process built around revision.  Papers 1 and 2 run through three stages: a thesis statement, quote list, and rough outline; a complete first draft reviewed by our Writing Fellow; and a substantially revised final draft.  Within each of those papers' 20% of the course grade, the scaffold deliverable counts 10%, the first draft 30%, and the final draft 60%. Paper 3 has no separate outline stage.  You go from the assignment sheet straight to a full first draft, with twelve days to write it, so its 20% divides as 40% first draft and 60% final draft.  Within the final-draft rubrics for Papers 1 and 2, 10 points are reserved for the required Writing Fellow conference and your response to it; Paper 3 has no such requirement and no such points.  In every case the revision carries the majority of the weight, because the revision is where the learning is.  Papers 1 and 2 run 1200 to 1500 words, and Paper 3 runs 1500 to 1800 words.  All assignments must be submitted through Canvas by 10:59 PM Eastern Time on the due date, subject to the flexible submission policy stated above.
+Three formal essays anchor the semester, and you develop each one through a scaffolded process built around revision.  Papers 1 and 2 run through three stages: a thesis statement, quote list, and rough outline; a complete first draft reviewed by our Writing Fellow; and a substantially revised final draft.  Within each of those papers' 20% of the course grade, the scaffold deliverable counts 10%, the first draft 30%, and the final draft 60%. Paper 3 has no separate outline stage.  You go from the assignment sheet straight to a full first draft, with twelve days to write it, so its 20% divides as 40% first draft and 60% final draft.  Within the final-draft rubrics for Papers 1 and 2, 10 points are reserved for the required Writing Fellow conference and your response to it; Paper 3 has no such requirement and no such points.  In every case the revision carries the majority of the weight, because the revision is where the learning is.  Papers 1 and 2 run 1200 to 1500 words, and Paper 3 runs 1500 to 1800 words.  All assignments must be submitted through Canvas by 11:59 PM Eastern Time on the due date, subject to the flexible submission policy stated above.
 
 #### Schedule of Essay Due Dates
 
-The scaffolded deliverables and drafts for each essay fall on the dates below (all times 10:59 PM Eastern, submitted through Canvas).  The full day-by-day schedule, including readings and informal writing prompts, appears in the Schedule table below.
+The scaffolded deliverables and drafts for each essay fall on the dates below (all times 11:59 PM Eastern, submitted through Canvas).  The full day-by-day schedule, including readings and informal writing prompts, appears in the Schedule table below.
 
 | Assessment | Due Date |
 | --- | --- |
@@ -780,7 +778,11 @@ The scaffolded deliverables and drafts for each essay fall on the dates below (a
 | Essay 3 first draft (no conference required) | Thursday, December 3 |
 | Essay 3 final draft | Tuesday, December 8 (our last class meeting) |
 
-#### In-Class Participation (25%) {#participation}
+#### Participation (40%) {#participation}
+
+Of the 40 participation points, 30 come from in-class engagement, 5 from informal writing and 5 from on-time submissions.
+
+##### In-Class Engagement (30 points)
 
 This is a discussion seminar, so your voice is course material as much as the texts are, and we build the section's thinking together one meeting at a time.  This component has two halves, answering two different questions: *were you here and contributing?* and *how well?*  I wrote the Preparing for Discussion guide so that nobody has to improvise their way into the conversation.  Please read it before the first discussion, and come back to it whenever a text resists you.
 
@@ -805,31 +807,35 @@ A quiet day is not a penalty.  It is a half-point you did not earn, and I would 
 
 **Rotating discussion roles.**  So that participation takes more than one form, we rotate four structured roles: **facilitator, evidence keeper, devil's advocate, and connector**.  Each one gives you a concrete job in the conversation and a different way to contribute.  The [Discussion Roles](Participation/DiscussionRoles) page explains what each role does and how to prepare for it.
 
-#### Informal Writing (10%)
+##### Informal Writing (5 points)
 
 Informal writing includes the pre-class writing prompts posted on the schedule, in-class writing, and a semester-long commonplace book in which you collect quotations from our readings alongside your reactions, questions, and sightings of these texts "in the wild" (in memes, lyrics, advertisements, and the news).  The commonplace book may be kept in a notebook or digitally and will be reviewed informally at midterm and at the end of the semester.
 
-### **Laptops in the Classroom**
+##### On-Time Submissions (5 points)
+
+Each late assignment costs one of these five points. After five late assignments, you have no on-time points left. The [late work policy](#latework) also applies to each assignment.
+
+### Laptops in the Classroom
 
 Laptop use is by permission only.
 
-### **Recording Class**
+### Recording Class
 
 This class may be recorded for accommodation purposes.
 
-### **Withdrawal**
+### Withdrawal
 
 The last day to withdraw with a "W" grade is Tuesday, November 17, 2026.
 
-### **Academic Integrity**
+### Academic Integrity
 
 Academic integrity will be taken very seriously in this course.  Students who violate College rules on academic dishonesty will be subject to disciplinary action, which includes the possible failure of the course and/or dismissal from the College.  For a brief take on this complicated issue, follow these guidelines: do your own work, clearing any collaborations ahead of time and giving full credit; cite your sources fully and explicitly; and, for quotations, use quotation marks and cite fully, while for summary or paraphrase, cite fully and explicitly at the end of the relevant paragraph or sentence.  For further details, please read carefully and be familiar with the [Student Handbook guidelines](https://www.ursinus.edu/life-at-ursinus/handbook/academic-policies-including-academic-honesty/) on the Ursinus College website.
 
-### **Accommodations for Accessibility and Disabilities** {#accommodations}
+### Accommodations for Accessibility and Disabilities {#accommodations}
 
 As the instructor of this course, I strive to provide an inclusive learning environment.  If you experience barriers to learning in this course, do not hesitate to discuss them with me.  The Office of Disability and Access also works with students who have any form of disability, whether visible or invisible, learning, physical, emotional, behavioral, sensory, developmental or cognitive, and need accommodations to increase their access to this learning environment.  Students are encouraged to reach out to Karalyn McGrorty Derstine to discuss support and accommodations they may need.  The Disability and Access office is in Lower Wismer, with the ISS office.  Students can schedule a meeting with Disability and Access using their scheduling link ([https://kderstine.youcanbook.me/](https://kderstine.youcanbook.me/)) or by emailing [disabilityandaccess@ursinus.edu](mailto:disabilityandaccess@ursinus.edu).  Students can also review accessibility and disabilities services online at the Disability and Access at Ursinus webpage.
 
-### **Common Events**
+### Common Events
 
 CIE Common Events are mandatory for all CIE students and faculty, and attendance at them is part of the fourth credit hour of the course.  Two of this fall's events are held during the extended Wednesday afternoon Common hours, so they do not conflict with our Tuesday/Thursday meetings, and the semester opens with an event on Friday, August 21, before classes begin.  The November event is different: it is a student docent-led tour that our section takes together during our own class period, so we meet at the Berman Museum on Thursday, November 19 rather than in Pfahler 208.  Specific details about each event will be sent to all CIE students and faculty beforehand, and I will confirm times and locations as they are finalized.  The Fall 2026 events are:
 
@@ -840,7 +846,7 @@ CIE Common Events are mandatory for all CIE students and faculty, and attendance
 | **Banned Books Panel**, a conversation on intellectual freedom and the fight against censorship, marking Banned Books Week. | Wednesday, October 14, 1:30-2:30 PM | Bomberger Auditorium |
 | **Student docent-led exhibition tour** (Center for Humanities in Action), a [Berman Museum](https://www.ursinus.edu/berman/exhibitions/) tour we take as a class, connecting the exhibition to Deloria's *God Is Red*. | Thursday, November 19, during our 1:30-2:45 PM class period (event week of November 16-20) | The Berman Museum of Art |
 
-### **Resources**
+### Resources
 
 Whenever you want some extra support with a writing or speaking assignment, for this class or any other, consider visiting [the Center for Writing and Speaking](https://www.ursinus.edu/offices/center-for-writing-and-speaking/) (Olin 302, [cws@ursinus.edu](mailto:cws@ursinus.edu)).  The Center is staffed by trained peer tutors who can help you at any stage of the writing process: you can go to them to ask about your ideas early in the process, while you are still brainstorming; you can go when you have a rough draft; or you can go when you are almost finished revising.  It is a very good idea to have a smart and sympathetic reader look over your paper before handing it in.  The [Institute for Student Success](https://www.ursinus.edu/offices/institute-for-student-success/) ([instituteforstudentsuccess@ursinus.edu](mailto:instituteforstudentsuccess@ursinus.edu)) coordinates additional academic support.  Additional campus resources include the [Bear to Bear Student Emergency Fund](https://www.ursinus.edu/offices/financial-aid-and-scholarships/bear2bear-student-emergency-fund/), the [Academic Calendar (2026-2027)](https://www.ursinus.edu/live/files/5529-webacademiccalendar-2026-27), [Tech Support](https://www.ursinus.edu/offices/information-technology/), the Office of Career and Professional Development, [DART: Diversity Action Resource Team](https://www.ursinus.edu/about/diversity-action-resource-team-dart/), [Religious and Spiritual Life](https://www.ursinus.edu/offices/religious-and-spiritual-life/), Campus Safety, the Institute for Inclusion and Equity, [Radiance Peer Connection](https://www.ursinus.edu/offices/institute-for-inclusion-and-equity/lgbtq/radiance/), Peer Advocates, UCARE, the Registrar's Office, Myrin Library, the Wellness Center, and the [Final Exam Schedule](https://www.ursinus.edu/offices/registrar/course-information/).
 

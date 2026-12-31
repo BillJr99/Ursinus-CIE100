@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - McPhee Writing Prompt"
 
 
 info:
+  purpose: "Build a short interpretation from a specific detail in McPhee’s writing."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document."

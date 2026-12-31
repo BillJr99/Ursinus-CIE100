@@ -4,6 +4,7 @@ permalink: Participation/Warmup
 title: "CIE100: Common Intellectual Experience - Warmup"
 
 info:
+  purpose: "Introduce yourself and check that you understand the course deadlines and grading rules."
   coursenum: CIE100
   chatname: "Microsoft Teams"
   submission: "Submit this assignment in Canvas: your survey answers and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
@@ -36,7 +37,7 @@ Please read [the course syllabus]({{ site.baseurl }}).
 
 ### Syllabus Quiz
 
-Take the Syllabus Quiz in Canvas.  It asks about late work, when assignments close, the On-Time Submissions category, and final exams week, so read those parts of the syllabus first.  Here are the questions. You will choose your answers in Canvas:
+Take the Syllabus Quiz in Canvas.  It asks about late work, when assignments close, on-time credit within Participation, and final exams week, so read those parts of the syllabus first.  Here are the questions. You will choose your answers in Canvas:
 
 1.  How much is taken off a late deliverable for each day it is late?
     - a) 5% per day
@@ -50,11 +51,11 @@ Take the Syllabus Quiz in Canvas.  It asks about late work, when assignments clo
     - c) It never closes, so I can submit at any time
     - d) 15 days after its due date
 
-3.  How does the On-Time Submissions category affect my grade?
-    - a) It is worth 20% of the final grade, and it only counts missed deliverables
-    - b) It is worth 10% of the final grade, and each late item takes 1 point off it
+3.  How do On-Time Submissions count toward Participation?
+    - a) It is worth 10% of the final grade, and it only counts missed deliverables
+    - b) It is worth 5% of the final grade, and each late item takes 1 point off it
     - c) It is extra credit and cannot lower my grade
-    - d) It is worth 10% of the final grade, and each late item takes 5 points off it
+    - d) It is worth 5% of the final grade, and each late item takes 5 points off it
 
 4.  Will work be accepted during final exams week or after the final class meeting?
     - a) Yes, with the usual late penalty

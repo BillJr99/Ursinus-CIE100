@@ -5,6 +5,7 @@ title: "CIE100: Common Intellectual Experience - Evidence Workshop: Claim, Evide
 
 
 info:
+  purpose: "Select quotations that support your claim and explain what each one contributes."
   coursenum: CIE100
   points: 10
   submission: "Please submit a word processed or PDF document through Canvas by the due date on the syllabus."
