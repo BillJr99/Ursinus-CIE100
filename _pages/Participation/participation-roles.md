@@ -35,7 +35,7 @@ The roles exist for two reasons.  First, they spread the labor of a good discuss
 
 ##### Facilitator
 
-**What you do:** open the discussion and keep it moving.  Arrive with two or three real questions (the Preparing for Discussion guide shows you how to grow a question from a quotation), invite specific people in, especially the quieter voices, and notice when the conversation has exhausted a thread and needs a new one.
+**What you do:** open the discussion and keep it moving.  Arrive with two or three questions drawn from a passage in the reading.  Invite specific people in, especially the quieter voices, and notice when the conversation has exhausted a thread and needs a new one.
 
 **How to prepare:** write your questions in advance and sequence them from concrete ("what is actually happening in this passage?") to interpretive ("what does it mean?") to evaluative ("is it right? do we agree?").  Have one more question than you think you'll need.  You don't need the answers.  You need to keep the room asking.
 
@@ -49,7 +49,7 @@ The roles exist for two reasons.  First, they spread the labor of a good discuss
 
 **What you do:** keep the discussion from agreeing too easily.  When the room converges, voice the strongest objection you can find, the counter-position a thoughtful dissenter would actually hold.  Make the strongest case for the view nobody in the room is defending.
 
-**How to prepare:** use the *argue the other side* exercise from the Preparing for Discussion guide.  Write the best version of the argument against wherever you expect the class to land, and anchor it in at least one line from the text.  The one rule for this role is sincerity.  Your objection has to be one a careful reader could actually hold.
+**How to prepare:** write the best version of the argument against wherever you expect the class to land, and anchor it in at least one line from the text.  The one rule for this role is sincerity.  Your objection has to be one a careful reader could actually hold.
 
 ##### Connector
 
@@ -67,5 +67,5 @@ Serving in a role well is one of the clearest ways to earn both halves of your p
 
 #### See also
 
-- Preparing for Discussion and How Participation Works: the routine, the exercises, and the rubric.
+- [The participation rubric]({{ site.baseurl }}/#participation) explains how I assess your contributions.
 - [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts): getting through the reading itself.

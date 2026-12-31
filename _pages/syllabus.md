@@ -784,7 +784,7 @@ Of the 40 participation points, 30 come from in-class engagement, 5 from informa
 
 ##### In-Class Engagement (30 points)
 
-This is a discussion seminar, so your voice is course material as much as the texts are, and we build the section's thinking together one meeting at a time.  This component has two halves, answering two different questions: *were you here and contributing?* and *how well?*  I wrote the Preparing for Discussion guide so that nobody has to improvise their way into the conversation.  Please read it before the first discussion, and come back to it whenever a text resists you.
+This is a discussion seminar, so your voice is course material as much as the texts are, and we build the section's thinking together one meeting at a time.  This component has two halves, answering two different questions: *were you here and contributing?* and *how well?*  Before our first discussion, read [How to Read Hard Texts in CIE]({{ site.baseurl }}/Participation/ReadingHardTexts).  The [discussion roles]({{ site.baseurl }}/Participation/DiscussionRoles) give you ways to bring your questions and evidence into the conversation.
 
 **Daily meaningful participation: about half of the 30 points.**  You earn **half a point toward your final grade for each class meeting in which you contribute meaningfully**, which comes to roughly fourteen to fifteen points across the semester's discussions.  I define "meaningful" broadly on purpose, because a good discussion needs more than one kind of voice and because you all arrive ready to contribute in different ways.  That is the principle of Universal Design the whole course is built on.  Any of these earns the day's credit:
 
@@ -796,7 +796,7 @@ This is a discussion seminar, so your voice is course material as much as the te
 
 A quiet day is not a penalty.  It is a half-point you did not earn, and I would like you to finish the semester having left very few of them on the table.
 
-**Quality of engagement: the other half.**  The remaining points reflect the *depth* of your contributions across the term, and I assess them holistically against the rubric below at midterm and again at the end.  I will tell you where you stand at midterm, and you will complete a short self-assessment at both points (see the Preparing for Discussion guide), so your own sense of your growth is part of the grade and nothing at the end comes as a surprise.
+**Quality of engagement: the other half.**  The remaining points reflect the *depth* of your contributions across the term, and I assess them holistically against the rubric below at midterm and again at the end.  I will tell you where you stand at midterm, and you will complete a short self-assessment at both points, so your own sense of your growth is part of the grade and nothing at the end comes as a surprise.
 
 | Dimension | Pre-Emerging | Beginning | Progressing | Proficient |
 | --- | --- | --- | --- | --- |
