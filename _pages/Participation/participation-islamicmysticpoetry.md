@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/IslamicMysticPoetry
-title: "CIE100: Common Intellectual Experience - Islamic Mystic Poetry Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Islamic Mystic Poetry Discussion Board"
 
 
 info:

@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/McPhee
-title: "CIE100: Common Intellectual Experience - McPhee Writing Prompt"
+title: "CIE100: Common Intellectual Experience - McPhee Discussion Board"
 
 
 info:

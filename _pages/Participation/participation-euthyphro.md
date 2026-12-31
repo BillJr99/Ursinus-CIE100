@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/Euthyphro
-title: "CIE100: Common Intellectual Experience - Euthyphro Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Euthyphro Discussion Board"
 
 
 info:

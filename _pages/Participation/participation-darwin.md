@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/Darwin
-title: "CIE100: Common Intellectual Experience - Darwin Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Darwin Discussion Board"
 
 
 info:

@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/Adichie
-title: "CIE100: Common Intellectual Experience - Dear Ijeawele Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Dear Ijeawele Discussion Board"
 
 
 info:

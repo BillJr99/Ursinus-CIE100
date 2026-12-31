@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/Sappho
-title: "CIE100: Common Intellectual Experience - Sappho Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Sappho Discussion Board"
 
 
 info:

@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/Forster
-title: "CIE100: Common Intellectual Experience - The Machine Stops Writing Prompt"
+title: "CIE100: Common Intellectual Experience - The Machine Stops Discussion Board"
 
 
 info:

@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/McLuhan
-title: "CIE100: Common Intellectual Experience - McLuhan Writing Prompt"
+title: "CIE100: Common Intellectual Experience - McLuhan Discussion Board"
 
 
 info:

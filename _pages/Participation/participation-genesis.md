@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/Genesis
-title: "CIE100: Common Intellectual Experience - Genesis Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Genesis Discussion Board"
 
 
 info:

@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/Coates
-title: "CIE100: Common Intellectual Experience - Between the World and Me Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Between the World and Me Discussion Board"
 
 
 info:

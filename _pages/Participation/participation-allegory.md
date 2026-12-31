@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/Allegory
-title: "CIE100: Common Intellectual Experience - Allegory of the Cave Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Allegory of the Cave Discussion Board"
 
 
 info:

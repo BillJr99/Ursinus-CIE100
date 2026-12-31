@@ -1,7 +1,7 @@
 ---
 layout: assignment
 permalink: Participation/Deloria
-title: "CIE100: Common Intellectual Experience - Deloria Writing Prompt"
+title: "CIE100: Common Intellectual Experience - Deloria Discussion Board"
 
 
 info:
