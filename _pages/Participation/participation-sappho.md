@@ -21,7 +21,7 @@ tags:
 
 Please read the questions below and answer them in a letter addressed to the author, about as long as a 1-2 paragraph response.  Write to Sappho in your own voice, and quote the text at least once to support what you say.  As you choose your quote, look for the passage whose particular words matter to your point, and not just one that happens to mention your subject.  Please submit your letter through Canvas by the due date on the syllabus.
 
-At this point in the semester, I'm still asking only for a claim and a quote.  That changes with the Islamic Mystic Poetry response, when I'll begin asking you to take on a counterargument, too.  We'll practice that in class first, in the Counterargument and Concession workshop.
+At this point in the semester, I'm still asking only for a claim and a quote.  That changes with the Islamic Mystic Poetry response, when I'll begin asking you to take on a counterargument, too.
 
 If a letter doesn't suit what you want to say about Sappho, you may use any of the other four response genres instead (analytic, dialogue, marginalia+aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)).  Either way, please include a claim and a quote.
 

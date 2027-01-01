@@ -8,7 +8,7 @@ info:
   purpose: "Examine your assumptions and reactions before judging a text."
   coursenum: CIE100
   points: 10
-  submission: "Please submit a word processed or PDF document through Canvas by the due date on the syllabus."
+  submission: "Post your response on the class discussion board by the due date on the syllabus."
   submission_types: written
   goals:
     - To meet a text four different ways before judging it
@@ -36,7 +36,7 @@ As you read, mark the text for the four questions below.  This works best during
 
 ## Task: The Written Response
 
-Please write **one short paragraph (or 2-3 rich bullets) for each of the four A's**, and anchor each one with **at least one quoted passage** from the text, with a page or line reference.  The whole response should come to roughly the equivalent of 1-2 paragraphs of the usual weekly response.  Because the form is short, you'll spend most of your time choosing the passages.  Please submit your response through Canvas by the due date on the syllabus.
+Please write **one short paragraph (or 2-3 rich bullets) for each of the four A's**, and anchor each one with **at least one quoted passage** from the text, with a page or line reference.  The whole response should come to roughly the equivalent of 1-2 paragraphs of the usual weekly response.  Because the form is short, you'll spend most of your time choosing the passages.  Post your response on the class discussion board by the due date on the syllabus.
 
 ## Criteria
 

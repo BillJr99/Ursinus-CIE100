@@ -21,7 +21,7 @@ tags:
 
 Adichie wrote a letter, so let's write back to her!  Please read the questions below and answer them in a letter addressed to the author, about as long as a 1-2 paragraph response.  Write in your own voice, and quote the text at least once to support what you say.  As you choose your quote, look for a passage whose particular words matter to your point, and not one that just mentions your subject.  Please submit your letter through Canvas by the due date on the syllabus.
 
-This is one of the last prompts where I'm asking only for a claim and a quote.  Beginning with the Islamic Mystic Poetry response, I'll ask you to take on a counterargument each time, too.  We'll work through that together in the Counterargument and Concession workshop before you have to do it on your own.
+This is one of the last prompts where I'm asking only for a claim and a quote.  Beginning with the Islamic Mystic Poetry response, I'll ask you to take on a counterargument each time, too.
 
 I suggest a letter because that is the form Adichie chose, but you are welcome to use any of the other four genres instead (analytic, dialogue, marginalia+aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)), so long as you still give me a claim and a quote.
 

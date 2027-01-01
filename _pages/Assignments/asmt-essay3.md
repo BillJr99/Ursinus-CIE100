@@ -80,7 +80,7 @@ Please choose **one** of the following options.  Whichever option you choose, yo
 
 You'll build this essay in two stages, which together make up the 100 points.  The complete first draft is worth 40 points, and the revised final draft is worth 60.  **No Writing Fellow conference is required for this essay.**  You are welcome to book one, and it will help, but unlike Essays 1 and 2, it is not part of this essay's grade.  Your final draft should still respond substantively to your own rereading and to our Forster discussion, and cosmetic edits don't count as revision.
 
-This essay also has **no separate outline deliverable**, so you'll go straight from the assignment sheet to a full draft.  You've done the thesis-and-outline work twice by now, and the harder problem here is bringing the texts together.  You'll do that thinking in the Thesis Workshop and the Evidence Workshop, and neither one is submitted as part of this essay's grade.
+This essay also has **no separate outline deliverable**, so you'll go straight from the assignment sheet to a full draft.  You've done the thesis-and-outline work twice by now, and the harder problem here is bringing the texts together.  You'll do that thinking in the Thesis Workshop and the Evidence Workshop. Neither one counts toward this essay's grade; both are their own graded participation deliverables.
 
 1.  **First Draft.**  A complete draft of the full 1500 to 1800 words, and not a partial sketch.
 2.  **Final Draft.**  Your revised essay, along with a one-paragraph revision memo.  Which feedback helped you reconsider your argument?  Explain what you changed, why you changed it, and what you can argue now that you couldn't in your first draft.
