@@ -115,7 +115,7 @@ I'll give you detailed written feedback on the five areas below.  You can use my
 
 ### Starting the Quote List: A Quote-and-Point Sheet
 
-Let's get your quote list started.  Choose three quotations: two that could support a claim, and one that pushes back on it.  At least one of the three should come from Coates.  For each one, write the page, the exact words you will analyze, one sentence of analysis (why *these* words and not others), and one sentence naming the point it could support.  If you think of a MEAL paragraph (Main idea, Evidence, Analysis, Link), those last two sentences are the Analysis and the Main idea, so every row here is the start of a paragraph!
+Let's get your quote list started.  Choose three quotations: two that could support a claim, and one that pushes back on it.  At least one of the three should come from Coates.  For each one, write the page, the exact words you will analyze, one sentence of analysis (why *these* words and not others), and one sentence naming the point it could support.  If you think of a MEAL paragraph (Main idea, Evidence, Analysis, Link), those last two sentences are the Main idea and the Analysis, so every row here is the start of a paragraph!
 
 The third quotation is not optional, because this essay asks you to work with the passages that disagree with you.  Once you have all three, draft a provisional thesis.  It will probably change, and that's fine.  You may fill this in on paper, in a document, or by dictation.
 
@@ -124,12 +124,12 @@ QUOTE-AND-POINT SHEET (Essay 2 brainstorm)
 Option I lean toward (1 / 2 / 3): ___   Second text I'd pair with Coates: ___________
 
 QUOTATION 1 (supports, from Coates)    p. ___   Words I will analyze: "____________"
-  A (analysis): These words matter because ________________________.
   M (the point it could support): This could support the claim that ________.
+  A (analysis): These words matter because ________________________.
 
 QUOTATION 2 (supports)    p. ___   Words I will analyze: "____________"
-  A: These words matter because ________________________.
   M: This could support the claim that ________________________.
+  A: These words matter because ________________________.
 
 QUOTATION 3 (pushes back on me)  p. ___   Words: "____________"
   The strongest objection this passage makes to my point: ____________.

@@ -94,7 +94,7 @@ Please write a short response, one or two paragraphs, to the two questions below
    - "In my own feed, ... works like the shadows on the wall, because ..."
 6. Read it once out loud, then use the Self-Check below.
 
-For the first few weeks, I'm asking only for a claim and a quote to support it. Starting with the Islamic Mystic Poetry response, I'll also ask you to take on a counterargument, and we'll practice that together first in the Counterargument and Concession workshop.
+For the first few weeks, I'm asking only for a claim and a quote to support it. Starting with the Islamic Mystic Poetry response, I'll also ask you to take on a counterargument.
 
 I suggest an analytic response here, but you may use any of the five response genres (analytic, letter, dialogue, marginalia plus aphorism, or the [Four A's]({{ site.baseurl }}/Participation/FourAs)), as long as you still give me a claim and a quote.
 
