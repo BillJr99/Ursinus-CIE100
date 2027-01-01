@@ -260,8 +260,8 @@ schedule:
         points: 30
         submission_types: "written"
     readings:
-      - rtitle: "Essay 1 Assignment Sheet and Sample Essays"
-        rlink: false
+      - rtitle: "Essay 1 Assignment Sheet"
+        rlink: "Assignments/Essay1"
       - rtitle: "Writing Center: Formatting Quotations"
         rlink: "https://www.ursinus.edu/live/files/4032-choosing-and-formatting-quotations-ppt-001"
   - week: "2"
@@ -275,8 +275,6 @@ schedule:
     readings:
       - rtitle: "Katie Merz, Live the Questions (Smokestack)"
         rlink: "https://www.ursinus.edu/live/profiles/5345-katie-merz-live-the-questions/_ingredients/templates/berman-2018/exhibition"
-      - rtitle: "Visual Response Worksheet"
-        rlink: false
       - rtitle: "How to Read Hard Texts in CIE"
         rlink: "Participation/ReadingHardTexts"
   - week: "2"
@@ -314,8 +312,6 @@ schedule:
     readings:
       - rtitle: "Sappho (Barnard translation)"
         rlink: false
-      - rtitle: "Islamic Mystic Poetry Worksheet"
-        rlink: false
   - week: "3"
     date: "1"
     title: "Islamic Mystic Poetry: Longing for the Divine"
@@ -330,8 +326,6 @@ schedule:
         submission_types: "written"
     readings:
       - rtitle: "Islamic Mystic Poetry (CIE Reader)"
-        rlink: false
-      - rtitle: "Islamic Mystic Poetry Worksheet"
         rlink: false
   - week: "4"
     date: "0"
