@@ -615,6 +615,12 @@ schedule:
         dlink: "Participation/Forster"
         points: 10
         submission_types: "written"
+      - dtitle: "Essay 3: First Draft Due"
+        dlink: "Assignments/Essay3"
+        points: 40
+        rubricpath: "_pages/Assignments/asmt-essay3.md"
+        rubricsection: first_draft
+        submission_types: "written"
     readings:
       - rtitle: "McLuhan selections (CIE Reader)"
         rlink: false
@@ -632,12 +638,6 @@ schedule:
         dlink: "Assignments/Essay3"
         points: 60
         rubricpath: "_pages/Assignments/asmt-essay3.md"
-        submission_types: "written"
-      - dtitle: "Essay 3: First Draft Due"
-        dlink: "Assignments/Essay3"
-        points: 40
-        rubricpath: "_pages/Assignments/asmt-essay3.md"
-        rubricsection: first_draft
         submission_types: "written"
     readings:
       - rtitle: "Forster, The Machine Stops (CIE Reader)"
