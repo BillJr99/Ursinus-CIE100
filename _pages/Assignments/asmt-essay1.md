@@ -6,7 +6,7 @@ title: "CIE100: Common Intellectual Experience - Essay 1"
 
 info:
   coursenum: CIE100
-  points: 100
+  points: 88
   purpose: "To turn close reading into a specific, arguable claim by asking what it takes to see the world, and ourselves, more clearly."
   tilt:
     task: "Write a 1200-1500 word MLA essay that advances a contestable thesis on one of the prompts, grounded in close reading of Plato, Adichie, and/or Merz, and built through the draft-and-revision process."

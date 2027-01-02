@@ -6,7 +6,7 @@ title: "CIE100: Common Intellectual Experience - Essay 2"
 
 info:
   coursenum: CIE100
-  points: 100
+  points: 88
   purpose: "To bring texts from different traditions and centuries into real conversation about what we owe the people, faiths, and institutions that shape us."
   tilt:
     task: "Write a 1200-1500 word MLA essay advancing an arguable thesis that centers on Coates' Between the World and Me and brings it into conversation with at least one of Sappho, the Islamic mystic poets, or Euthyphro, built through the draft-and-revision process."
