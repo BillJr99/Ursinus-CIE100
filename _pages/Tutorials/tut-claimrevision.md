@@ -16,7 +16,7 @@ tags:
 
 ## The Text
 
-The reading is Aesop's "The Ant and the Grasshopper," in *The Fables of Aesop*, selected, told anew and their history traced by Joseph Jacobs, done into pictures by Richard Heighway (London: Macmillan, 1894). Project Gutenberg eBook #28: https://www.gutenberg.org/ebooks/28. The fable is about 150 words, and the quotation below is verbatim from that edition.
+The reading is Aesop's "The Ant and the Grasshopper," in *The Fables of Aesop*, selected, told anew and their history traced by Joseph Jacobs, done into pictures by Richard Heighway (London: Macmillan, 1894). You can read it at [Project Gutenberg](https://www.gutenberg.org/ebooks/28), and the text below is copied from there, including one missing quotation mark before "we have got plenty."
 
 > In a field one summer’s day a Grasshopper was hopping about, chirping
 > and singing to its heart’s content. An Ant passed by, bearing along
@@ -60,7 +60,7 @@ The reading is Aesop's "The Ant and the Grasshopper," in *The Fables of Aesop*, 
 1.  "while it saw the ants distributing every day corn and grain from the stores they had collected in the summer"
 2.  "the Grasshopper had no food and found itself dying of hunger"
 
-**One sentence a reader could answer back with:** The ants' stores came from their own labour, so the fable may praise prudence without saying that the prepared owe anything to the unprepared.
+**One sentence a reader could answer back with:** The ants' stores came from their own labor, so the fable may praise prudence without saying that the prepared owe anything to the unprepared.
 
 ## Using This With Your Own Draft
 
