@@ -122,7 +122,7 @@ You'll develop this essay in three stages, which together make up the 100 points
 Between your first and final drafts, please meet **in person** with our Writing Fellow.  This meeting is required, and your final draft has to respond substantively to that conversation (cosmetic edits don't count as revision).  One row of the rubric covers both parts together: meeting with her, and a final draft that visibly responds to the conversation.  Doing only one of the two earns only partial credit on that row.  In your revision memo, please name the change that came out of your conference, so that the credit is easy for me to see.  Our whole section shares one Writing Fellow, so please book early!
 
 1.  **Thesis Statement, Quote List, and Rough Outline.**  A one to two sentence working thesis, a list of four to six quotations (with page numbers) that you expect to use as evidence, and a paragraph-level outline.
-2.  **First Draft.**  A complete draft of the full 1200 to 1500 words, and not a partial sketch.  The more complete your draft is, the more you'll get out of your Writing Fellow conference.  Before you write it, see [The Claim, Revised Three Times]({{ site.baseurl }}/Tutorials/ClaimRevision) for how a claim changes across drafts.
+2.  **First Draft.**  A complete draft of the full 1200 to 1500 words, and not a partial sketch.  The more complete your draft is, the more you'll get out of your Writing Fellow conference.
 3.  **Final Draft.**  Your revised essay, along with a one-paragraph revision memo.  Which feedback helped you reconsider your argument?  Explain what you changed, why you changed it, and what you can argue now that you couldn't in your first draft.
 
 ### First Draft Rubric

@@ -23,7 +23,7 @@ tags:
 
 ## Purpose
 
-Before each essay, let's take a little time to draft a **working thesis**.  I call it a working thesis because it is meant to improve.  If you write your thesis the night before the draft is due, there is no time left to change it, and you can only follow it.  If you write one now, you still have time to test it, argue with it, and throw it out!  This is a standalone mini-assignment: it helps you prepare for the upcoming essay, and it doesn't change anything about the essay assignment itself.
+Before each essay, let's take a little time to draft a **working thesis**.  I call it a working thesis because it is meant to improve.  If you write your thesis the night before the draft is due, there is no time left to change it, and you can only follow it.  If you write one now, you still have time to test it, argue with it, and throw it out!  This is a standalone mini-assignment: it helps you prepare for the upcoming essay, and it doesn't change anything about the essay assignment itself.  For a worked example of a claim changing across three drafts, see [The Claim, Revised Three Times]({{ site.baseurl }}/Tutorials/ClaimRevision).
 
 ## Task
 
