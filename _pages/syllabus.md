@@ -244,7 +244,7 @@ schedule:
     deliverables:
       - dtitle: "Essay 1 Handed Out"
         dlink: "Assignments/Essay1"
-        points: 100
+        points: 88
         submission_types: "written"
         rubricpath: "_pages/Assignments/asmt-essay1.md"
       - dtitle: "Participation: Thesis Workshop Due"
@@ -257,7 +257,9 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 1: First Draft Handed Out"
         dlink: "Assignments/Essay1"
-        points: 30
+        points: 18
+        rubricpath: "_pages/Assignments/asmt-essay1.md"
+        rubricsection: first_draft
         submission_types: "written"
     readings:
       - rtitle: "Essay 1 Assignment Sheet"
@@ -322,7 +324,9 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 1: First Draft Due"
         dlink: "Assignments/Essay1"
-        points: 30
+        points: 18
+        rubricpath: "_pages/Assignments/asmt-essay1.md"
+        rubricsection: first_draft
         submission_types: "written"
     readings:
       - rtitle: "Islamic Mystic Poetry (CIE Reader)"
@@ -407,7 +411,7 @@ schedule:
     deliverables:
       - dtitle: "Essay 2 Handed Out"
         dlink: "Assignments/Essay2"
-        points: 100
+        points: 88
         rubricpath: "_pages/Assignments/asmt-essay2.md"
         submission_types: "written"
       - dtitle: "Participation: Thesis Workshop (Paper 2) Handed Out"
@@ -416,7 +420,9 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 2: First Draft Handed Out"
         dlink: "Assignments/Essay2"
-        points: 30
+        points: 18
+        rubricpath: "_pages/Assignments/asmt-essay2.md"
+        rubricsection: first_draft
         submission_types: "written"
       - dtitle: "Participation: One-on-One Interview"
         dlink: "Assignments/Interview"
@@ -473,7 +479,9 @@ schedule:
         discussionpath: "_pages/Participation/participation-genesis.md"
       - dtitle: "Essay 2: First Draft Due"
         dlink: "Assignments/Essay2"
-        points: 30
+        points: 18
+        rubricpath: "_pages/Assignments/asmt-essay2.md"
+        rubricsection: first_draft
         submission_types: "written"
       - dtitle: "Informal Writing: Draft Four A's (Paper 2) Handed Out"
         dlink: "Participation/DraftFourAs"
@@ -547,7 +555,7 @@ schedule:
         discussionpath: "_pages/Participation/participation-deloria.md"
       - dtitle: "Essay 3 Handed Out"
         dlink: "Assignments/Essay3"
-        points: 100
+        points: 78
         submission_types: "written"
         rubricpath: "_pages/Assignments/asmt-essay3.md"
     readings:
@@ -565,7 +573,9 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 3: First Draft Handed Out"
         dlink: "Assignments/Essay3"
-        points: 40
+        points: 18
+        rubricpath: "_pages/Assignments/asmt-essay3.md"
+        rubricsection: first_draft
         submission_types: "written"
       - dtitle: "Essay 2: Final Draft Due"
         dlink: "Assignments/Essay2"
@@ -625,7 +635,9 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 3: First Draft Due"
         dlink: "Assignments/Essay3"
-        points: 40
+        points: 18
+        rubricpath: "_pages/Assignments/asmt-essay3.md"
+        rubricsection: first_draft
         submission_types: "written"
     readings:
       - rtitle: "Forster, The Machine Stops (CIE Reader)"
