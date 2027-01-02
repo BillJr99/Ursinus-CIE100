@@ -15,25 +15,25 @@ info:
     - To consider multiple viewpoints about ideas
   rubric:
     - weight: 15
-      description: "A claim (Goal 2)"
+      description: "A claim (a specific, arguable claim about the text)"
       preemerging: "The response summarizes the reading but makes no claim."
       beginning: "A claim is there, but it is hard to find or only restates what Plato says."
       progressing: "A clear claim, but it is not stated near the start, or the rest of the response drifts away from it."
       proficient: "One clear claim, stated in the first two sentences, that says what you actually think, and every other sentence supports it."
     - weight: 15
-      description: "A quote that matters (Goal 1)"
+      description: "A quote that matters (a well-chosen quote with its page or line)"
       preemerging: "No quote."
       beginning: "A quote is included, but it only mentions the topic, or it is not introduced."
       progressing: "A well-chosen quote, but you do not say which of its words matter, or the page or line is missing."
       proficient: "At least one quote whose particular words support your claim, introduced in your own sentence, with its page or line, and followed by a sentence on why those words matter."
     - weight: 20
-      description: "Question 1: the cave's symbols (Goal 1)"
+      description: "Question 1: the cave's symbols (explain the chains, shadows, fire and ascent in your own words)"
       preemerging: "Question 1 is not answered."
       beginning: "One or two of the four symbols are explained, or the answer copies the text."
       progressing: "All four symbols are explained in your own words, but the return to the cave is not discussed."
       proficient: "The chains, the shadows, the fire and the ascent are each explained in your own words, and you say why the freed prisoner returns and how Plato thinks the others receive him."
     - weight: 20
-      description: "Question 2: your own cave (Goal 3)"
+      description: "Question 2: your own cave (one concrete example from your own feed)"
       preemerging: "Question 2 is not answered."
       beginning: "Feeds are discussed in general, with no example of your own."
       progressing: "A concrete example from your own feed, but it is not tied to the shadows or the puppeteers."
