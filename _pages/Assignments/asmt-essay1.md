@@ -18,14 +18,41 @@ info:
     - To engage substantively with the drafting and revision process
     - To explore the question of what a real education and real unlearning require
 
+  first_draft:
+    description: "A complete first draft, scored 2 to 5 points in each of six categories, for 30 points in all. No draft earns 0. Submit it by its due date and use the feedback in your final draft."
+    rubric:
+      - description: "A complete draft (5 points)"
+        one: "(2 points) Incomplete: a partial sketch, an outline, or well short of the assigned length."
+        two: "(3 points) Nearly complete: most of the essay is there, but a section is missing or the draft is short."
+        three: "(5 points) Complete: a full draft of 1200 to 1500 words, with an introduction, body paragraphs, and a conclusion."
+      - description: "A working thesis (5 points)"
+        one: "(2 points) No thesis yet, or a topic statement rather than a claim."
+        two: "(3 points) A thesis is present but broad, or not yet arguable."
+        three: "(5 points) A specific, arguable thesis that the draft tries to defend."
+      - description: "Evidence and analysis (5 points)"
+        one: "(2 points) Few or no quotations, or quotations dropped in with no comment."
+        two: "(3 points) Quotations are present and mostly followed by comment, but some only restate the point."
+        three: "(5 points) Quotations are well chosen, framed, and followed by analysis that does work the quotation cannot do alone."
+      - description: "Paragraphs that build (5 points)"
+        one: "(2 points) The paragraphs summarize the texts one after another, like a book report."
+        two: "(3 points) Some paragraphs develop an idea, but others stay at summary."
+        three: "(5 points) Each body paragraph develops your own idea in support of your thesis."
+      - description: "MLA format and double spacing (5 points)"
+        one: "(2 points) Citations are missing or inconsistent, and the draft is not double spaced."
+        two: "(3 points) MLA citations are mostly correct, but there are slips or the spacing is inconsistent."
+        three: "(5 points) MLA in-text citations and the Works Cited are correct, quotations are integrated, and the draft is double spaced."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
   rubric:
-    - weight: 20
+    - weight: 19
       description: "Thesis: An Arguable Claim About the Text"
       preemerging: "No thesis, or a statement of topic ('This essay is about Plato's cave') rather than a claim. A reader cannot tell what you are arguing."
       beginning: "A thesis is present, but no one would dispute it.  It summarizes what the text says, or observes something the text itself states outright.  Nothing is at stake."
       progressing: "The thesis makes a claim a reasonable reader could reject, and it is specific to this text rather than to the topic in general. It may still be broader than the essay can actually support in 1200-1500 words."
       proficient: "The thesis makes a specific, arguable claim that this essay is the right size to defend, and it engages one of the course's core questions (what should matter to me, how should we live together, how can we understand the world, what will I do) instead of floating free of all four.  By the end of your first paragraph I know what you claim and why someone might disagree."
-    - weight: 20
+    - weight: 19
       description: "Quotation and the Work It Does"
       preemerging: "Few or no quotations, or quotations dropped into the essay with no framing and no comment.  The passages are left to speak for themselves, which they cannot do."
       beginning: "Quotations appear, but you chose them for what they are about rather than for how they are written.  They restate a point you already made in your own words instead of giving your reader something to look at."
@@ -43,24 +70,30 @@ info:
       beginning: "There is an order, but the reader has to reconstruct it.  Paragraphs cover more than one idea, or the body stays at summary."
       progressing: "Each paragraph does one job and develops the writer's own idea with evidence, and the transitions connect ideas instead of just marking a change of subject.  The essay moves from summary toward synthesis."
       proficient: "Each body paragraph builds on the last and develops your own idea in support of your thesis.  When you use more than one text, you bring passages from those texts together in the same paragraph and explain what you see by reading them together.  Your conclusion explains what you can now say about your thesis in light of that evidence."
-    - weight: 10
+    - weight: 9
       description: "MLA Format, Double Spacing, and Quotation Mechanics"
       preemerging: "Citations are absent, or quoted material is not marked as quoted.  The draft is not double spaced."
       beginning: "Citations are present but inconsistent in format, or page and line references are missing.  The spacing is inconsistent or missing."
       progressing: "MLA in-text citations and the Works Cited are correct apart from minor slips, quotations fit grammatically into your own sentences, and the draft is double spaced."
       proficient: "MLA format is correct throughout, quotations are integrated so the sentence reads naturally with the quoted words in it, alterations and ellipses are marked honestly, and the draft is double spaced throughout."
-    - weight: 10
+    - weight: 9
       description: "Writing Fellow Conference and Response"
       preemerging: "No conference took place."
       beginning: "A conference was scheduled but missed, or it took place but nothing in the final draft or the revision memo shows what came of it."
       progressing: "The conference took place and the revision memo describes what was discussed, but the final draft changes little in response to it."
       proficient: "You met in person with our Writing Fellow between the first and final drafts, and the final draft visibly responds to that conversation, with a change you can point to and name in your revision memo."
-    - weight: 15
+    - weight: 14
       description: "Revision and Reflection on the First Draft"
       preemerging: "The final draft is the first draft with the typos corrected.  There is no revision memo, or the memo describes edits where it should describe changes."
       beginning: "There are sentence-level changes, but the argument, the evidence, and the structure are still the ones the first draft had.  The memo lists changes without reflecting on them, and you acknowledge the Writing Fellow feedback without acting on it."
       progressing: "The final draft changes something that matters, whether that is a claim sharpened, a paragraph resequenced, or weak evidence replaced, and the revision memo explains what you changed and why, with a short reflection on how your argument developed.  At least one change responds to the Writing Fellow conference."
       proficient: "The revision reconsiders the essay instead of repairing it.  Perhaps the thesis is different because drafting taught you something, or you cut evidence that did not survive scrutiny.  The revision memo names the specific feedback and the specific change, reflects on what the essay now argues that the draft could not, and says what the process taught you."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
   readings:
     - rlink: "https://www.ursinus.edu/offices/center-for-writing-and-speaking/resources-for-students-/"
       rtitle: "Writing Resources for Students"
@@ -94,7 +127,7 @@ Between your first and final drafts, please meet **in person** with our Writing 
 
 ### First Draft Rubric
 
-You earn **30 points** for a complete first draft and **0 points** for an incomplete or missing draft.  Please check that your draft meets all four requirements.
+The first draft is scored 2 to 5 points in each of six categories, for 30 points.  The rubric is at the top of this page.  No draft earns 0.
 
 -   Write a full draft of 1200 to 1500 words.
 -   Include an introduction with a working thesis, body paragraphs, and a conclusion.
@@ -103,15 +136,16 @@ You earn **30 points** for a complete first draft and **0 points** for an incomp
 
 #### Written Feedback
 
-I'll give you detailed written feedback on the five areas below.  You can use my comments to plan your next draft.  These descriptions carry no points.
+I'll give you detailed written feedback on the six areas below.  You can use my comments to plan your next draft.  Each area earns 2, 3 or 5 points for the three levels, in the order shown.
 
 | Criterion | Pre-emerging | Progressing | Proficient |
 |---|---|---|---|
-| A complete draft | Incomplete: a partial sketch, an outline, or well short of the assigned length. | Nearly complete: most of the essay is there, but a section is missing or the draft is short. | Complete: a full draft of 1200 to 1500 words, with an introduction, body paragraphs, and a conclusion. |
-| A working thesis | No thesis yet, or a topic statement rather than a claim. | A thesis is present but broad, or not yet arguable. | A specific, arguable thesis that the draft tries to defend. |
-| Evidence and analysis | Few or no quotations, or quotations dropped in with no comment. | Quotations are present and mostly followed by comment, but some only restate the point. | Quotations are well chosen, framed, and followed by analysis that does work the quotation cannot do alone. |
-| Paragraphs that build | The paragraphs summarize the texts one after another, like a book report. | Some paragraphs develop an idea, but others stay at summary. | Each body paragraph develops your own idea in support of your thesis. When you use more than one text, you bring passages from those texts together in the same paragraph to explain how they support your idea. |
-| MLA format and double spacing | Citations are missing or inconsistent, and the draft is not double spaced. | MLA citations are mostly correct, but there are slips or the spacing is inconsistent. | MLA in-text citations and the Works Cited are correct, quotations are integrated, and the draft is double spaced. |
+| A complete draft (5 points) | Incomplete: a partial sketch, an outline, or well short of the assigned length. | Nearly complete: most of the essay is there, but a section is missing or the draft is short. | Complete: a full draft of 1200 to 1500 words, with an introduction, body paragraphs, and a conclusion. |
+| A working thesis (5 points) | No thesis yet, or a topic statement rather than a claim. | A thesis is present but broad, or not yet arguable. | A specific, arguable thesis that the draft tries to defend. |
+| Evidence and analysis (5 points) | Few or no quotations, or quotations dropped in with no comment. | Quotations are present and mostly followed by comment, but some only restate the point. | Quotations are well chosen, framed, and followed by analysis that does work the quotation cannot do alone. |
+| Paragraphs that build (5 points) | The paragraphs summarize the texts one after another, like a book report. | Some paragraphs develop an idea, but others stay at summary. | Each body paragraph develops your own idea in support of your thesis. When you use more than one text, you bring passages from those texts together in the same paragraph to explain how they support your idea. |
+| MLA format and double spacing (5 points) | Citations are missing or inconsistent, and the draft is not double spaced. | MLA citations are mostly correct, but there are slips or the spacing is inconsistent. | MLA in-text citations and the Works Cited are correct, quotations are integrated, and the draft is double spaced. |
+| Submitted on time (5 points) | Submitted two or more days late, or not at all. | Submitted up to one day late. | Submitted on or before the due date and time. |
 
 ## Academic Honesty
 
