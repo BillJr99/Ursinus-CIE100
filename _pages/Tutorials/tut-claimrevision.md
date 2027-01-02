@@ -5,7 +5,7 @@ title: "CIE100: Common Intellectual Experience - The Claim, Revised Three Times"
 
 info:
   coursenum: CIE100
-  purpose: "To show one claim revised three times, using a made-up reading that is not on the syllabus."
+  purpose: "To show one claim revised three times, using a public domain fable that is not on the syllabus."
   eyebrow: "Tutorial"
   numbering: false
 tags:
@@ -14,32 +14,58 @@ tags:
 - claims
 ---
 
-## About This Tutorial
+## The Text
 
-This page shows one claim revised three times. The reading is made up and is not on our syllabus: Dr. Amara Osei, "The Lighthouse and the Fog: Memory in a West African Port City" (2021), a short essay about a port city's lighthouse and what the town chose to remember. Working through a reading we do not have to answer for lets us watch the revision move without a course prompt in the way.
+The reading is Aesop's "The Ant and the Grasshopper," in *The Fables of Aesop*, selected, told anew and their history traced by Joseph Jacobs, done into pictures by Richard Heighway (London: Macmillan, 1894). Project Gutenberg eBook #28: https://www.gutenberg.org/ebooks/28. The fable is about 150 words, and the quotation below is verbatim from that edition.
+
+> In a field one summer’s day a Grasshopper was hopping about, chirping
+> and singing to its heart’s content. An Ant passed by, bearing along
+> with great toil an ear of corn he was taking to the nest.
+>
+> “Why not come and chat with me,” said the Grasshopper, “instead of
+> toiling and moiling in that way?”
+>
+> “I am helping to lay up food for the winter,” said the Ant, “and
+> recommend you to do the same.”
+>
+> “Why bother about winter?” said the Grasshopper; we have got plenty of
+> food at present.” But the Ant went on its way and continued its toil.
+> When the winter came the Grasshopper had no food and found itself dying
+> of hunger, while it saw the ants distributing every day corn and grain
+> from the stores they had collected in the summer. Then the Grasshopper
+> knew:
+>
+> It is best to prepare for the days of necessity.
 
 ## Version 1: A topic, not a claim
 
-> Osei writes about memory and a lighthouse in a West African port city.
+> The fable is about a grasshopper who plays all summer and an ant who works.
 
-**What changed and why:** This version names a topic but takes no position, so I rewrote it to state what Osei *argues* about memory, not just what she writes about.
+**What changed and why:** This names the subject but takes no position, so I rewrote it to say what the fable *does*: it praises the ant's prudence and prints a moral under it.
 
-## Version 2: A claim, but a broad one
+## Version 2: The moral everyone repeats
 
-> Osei argues that the lighthouse shows how a city remembers what it wants to forget.
+> The fable teaches that you should prepare for winter.
 
-**What changed and why:** This is a claim, but "remembers what it wants to forget" could describe almost any city, so I narrowed it to the mechanism Osei actually describes: the town restored the lighthouse while leaving the slave-trade archives closed.
+**What changed and why:** This is a claim, but no reader would reject it; it is the moral printed under the fable, and a summary of it. So I looked for a claim the text supports but a reader could argue with.
 
 ## Version 3: A claim a reader could reject
 
-> Osei argues that the port city restored its lighthouse as a monument to maritime pride while keeping the slave-trade archives closed, and that this pairing lets the town honor the sea without reckoning with the Middle Passage.
+> The fable praises saving, but it also shows the ants "distributing every day corn and grain from the stores they had collected in the summer" while the Grasshopper "found itself dying of hunger," so it teaches prudence and says nothing about sharing.
 
-**What changed and why:** This names the two acts and the effect, so a reader could disagree with it; the claim now has evidence behind it and a reason a reasonable person might push back.
+**What changed and why:** This rests on two exact phrases, so a reader can check it, and it is a claim a reader could answer back.
 
-## What the Three Versions Share
+**The two quotes it rests on:**
 
-Each version keeps the same subject and the same text. What changes is the *claim*: from a topic, to a broad assertion, to a specific, arguable one. A claim is not a summary of the reading; it is a position the reading supports and a reader could contest.
+1.  "while it saw the ants distributing every day corn and grain from the stores they had collected in the summer"
+2.  "the Grasshopper had no food and found itself dying of hunger"
+
+**One sentence a reader could answer back with:** The ants' stores came from their own labour, so the fable may praise prudence without saying that the prepared owe anything to the unprepared.
 
 ## Using This With Your Own Draft
 
-Take the working thesis from your Essay 1 outline and write three versions of it: a topic sentence, a broad claim, and a specific claim with the evidence and the effect named. Then ask which one a reader could reject. If none of them can be rejected, the claim is still a summary.
+Take the working thesis from your Essay 1 outline and write three versions of it: a topic sentence, the claim everyone would nod at, and a specific claim with the evidence and the effect named. Then ask which one a reader could reject.
+
+## What the Three Versions Share
+
+Each version keeps the same fable and the same subject. What changes is the claim, from a topic, to a moral everyone accepts, to a position a reader could reject.
