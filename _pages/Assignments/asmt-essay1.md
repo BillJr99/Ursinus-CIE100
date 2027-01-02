@@ -136,7 +136,7 @@ The first draft is scored 2 to 5 points in each of six categories, for 30 points
 
 #### Written Feedback
 
-I'll give you detailed written feedback on the six areas below.  You can use my comments to plan your next draft.  Each area is scored 2 to 5 points.
+I'll give you detailed written feedback on the six areas below.  You can use my comments to plan your next draft.  Each area earns 2, 3 or 5 points for the three levels, in the order shown.
 
 | Criterion | Pre-emerging | Progressing | Proficient |
 |---|---|---|---|

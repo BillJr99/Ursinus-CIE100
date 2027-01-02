@@ -129,7 +129,7 @@ The first draft is scored 2 to 7 points in each of the first five categories and
 
 #### Written Feedback
 
-I'll give you detailed written feedback on the six areas below.  You can use my comments to plan your next draft.  The first five areas are scored 2 to 7 points; Submitted on time is scored 2 to 5 points.
+I'll give you detailed written feedback on the six areas below.  You can use my comments to plan your next draft.  The first five areas earn 2, 5 or 7 points for the three levels, in the order shown; Submitted on time earns 2, 3 or 5.
 
 | Criterion | Pre-emerging | Progressing | Proficient |
 |---|---|---|---|
