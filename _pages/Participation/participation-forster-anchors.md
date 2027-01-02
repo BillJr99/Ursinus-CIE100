@@ -18,7 +18,7 @@ tags:
 
 ---
 
-CIE100, Tuesday, December 8, 2026. Large print, one passage per block. Cite as (Forster page, line) from the course Reader (CIE Reader, Fall 2025 to Spring 2027, item 8), which prints the story's own page numbers 1 to 25 and counts lines from the top of each page.
+CIE100, Tuesday, December 8, 2026. Large print, one passage per block. Cite as (Forster page, line) from the course Reader (CIE Reader, Fall 2025 to Spring 2027, item 8), which prints the story's own page numbers 1 to 25 and counts lines from the top of each page. The passage numbers below are the excerpt numbers in the Reader; this sheet selects seven of them.
 
 How to use it: for each passage, write one sentence on what it literally says, one sentence on what Forster wants us to feel, and one honest sentence connecting it to your own day.
 
