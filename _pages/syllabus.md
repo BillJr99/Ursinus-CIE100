@@ -244,7 +244,7 @@ schedule:
     deliverables:
       - dtitle: "Essay 1 Handed Out"
         dlink: "Assignments/Essay1"
-        points: 88
+        points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/asmt-essay1.md"
       - dtitle: "Participation: Thesis Workshop Due"
@@ -257,7 +257,7 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 1: First Draft Handed Out"
         dlink: "Assignments/Essay1"
-        points: 18
+        points: 30
         rubricpath: "_pages/Assignments/asmt-essay1.md"
         rubricsection: first_draft
         submission_types: "written"
@@ -324,7 +324,7 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 1: First Draft Due"
         dlink: "Assignments/Essay1"
-        points: 18
+        points: 30
         rubricpath: "_pages/Assignments/asmt-essay1.md"
         rubricsection: first_draft
         submission_types: "written"
@@ -411,7 +411,7 @@ schedule:
     deliverables:
       - dtitle: "Essay 2 Handed Out"
         dlink: "Assignments/Essay2"
-        points: 88
+        points: 100
         rubricpath: "_pages/Assignments/asmt-essay2.md"
         submission_types: "written"
       - dtitle: "Participation: Thesis Workshop (Paper 2) Handed Out"
@@ -420,7 +420,7 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 2: First Draft Handed Out"
         dlink: "Assignments/Essay2"
-        points: 18
+        points: 30
         rubricpath: "_pages/Assignments/asmt-essay2.md"
         rubricsection: first_draft
         submission_types: "written"
@@ -479,7 +479,7 @@ schedule:
         discussionpath: "_pages/Participation/participation-genesis.md"
       - dtitle: "Essay 2: First Draft Due"
         dlink: "Assignments/Essay2"
-        points: 18
+        points: 30
         rubricpath: "_pages/Assignments/asmt-essay2.md"
         rubricsection: first_draft
         submission_types: "written"
@@ -555,7 +555,7 @@ schedule:
         discussionpath: "_pages/Participation/participation-deloria.md"
       - dtitle: "Essay 3 Handed Out"
         dlink: "Assignments/Essay3"
-        points: 78
+        points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/asmt-essay3.md"
     readings:
@@ -573,7 +573,7 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 3: First Draft Handed Out"
         dlink: "Assignments/Essay3"
-        points: 18
+        points: 40
         rubricpath: "_pages/Assignments/asmt-essay3.md"
         rubricsection: first_draft
         submission_types: "written"
@@ -635,7 +635,7 @@ schedule:
         submission_types: "written"
       - dtitle: "Essay 3: First Draft Due"
         dlink: "Assignments/Essay3"
-        points: 18
+        points: 40
         rubricpath: "_pages/Assignments/asmt-essay3.md"
         rubricsection: first_draft
         submission_types: "written"
@@ -770,7 +770,7 @@ Beyond four absences, each **unexcused** absence subtracts **10 of the 30 points
 
 #### Papers (60%)
 
-Three formal essays anchor the semester, and you develop each one through a scaffolded process built around revision.  Papers 1 and 2 run through three stages: a thesis statement, quote list, and rough outline; a complete first draft reviewed by our Writing Fellow; and a substantially revised final draft.  Within each of those papers' 20% of the course grade, the scaffold deliverable counts 10%, the first draft 30%, and the final draft 60%. Paper 3 has no separate outline stage.  You go from the assignment sheet straight to a full first draft, with twelve days to write it, so its 20% divides as 40% first draft and 60% final draft.  Within the final-draft rubrics for Papers 1 and 2, 10 points are reserved for the required Writing Fellow conference and your response to it; Paper 3 has no such requirement and no such points.  In every case the revision carries the majority of the weight, because the revision is where the learning is.  Each first draft is graded complete or incomplete: a complete draft earns the first-draft points shown above, and an incomplete or missing draft earns none.  Papers 1 and 2 run 1200 to 1500 words, and Paper 3 runs 1500 to 1800 words.  All assignments must be submitted through Canvas by 11:59 PM Eastern Time on the due date, subject to the late work policy stated above.
+Three formal essays anchor the semester, and you develop each one through a scaffolded process built around revision.  Papers 1 and 2 run through three stages: a thesis statement, quote list, and rough outline; a complete first draft reviewed by our Writing Fellow; and a substantially revised final draft.  Within each of those papers' 20% of the course grade, the scaffold deliverable counts 10%, the first draft 30%, and the final draft 60%. Paper 3 has no separate outline stage.  You go from the assignment sheet straight to a full first draft, with twelve days to write it, so its 20% divides as 40% first draft and 60% final draft.  Within the final-draft rubrics for Papers 1 and 2, 10 points are reserved for the required Writing Fellow conference and your response to it; Paper 3 has no such requirement and no such points.  In every case the revision carries the majority of the weight, because the revision is where the learning is.  Each first draft is scored in categories: Papers 1 and 2 earn 30 points across six categories of 5 points each, and Paper 3 earns 40 points across five categories of 7 points each plus Submitted on time at 5. A draft that is not submitted earns 0.  Papers 1 and 2 run 1200 to 1500 words, and Paper 3 runs 1500 to 1800 words.  All assignments must be submitted through Canvas by 11:59 PM Eastern Time on the due date, subject to the late work policy stated above.
 
 #### Schedule of Essay Due Dates
 
